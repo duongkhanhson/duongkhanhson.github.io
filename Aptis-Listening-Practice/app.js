@@ -4,6 +4,7 @@ const state = {
   tests: [],
   currentTestIdx: 0,
   currentQuestionIdx: 0,
+  partFilter: "all", // "all" | "part1" | "part2" | "part3" | "part4"
   mode: "practice", // "practice" | "exam"
   limitPlays: false,
   answers: {},      // { [testId]: { [qNum]: value } }
@@ -31,7 +32,22 @@ const els = {
   btnPrev: document.getElementById("btnPrev"),
   btnNext: document.getElementById("btnNext"),
   qCounter: document.getElementById("qCounter"),
+  partFilter: document.getElementById("partFilter"),
 };
+
+function getVisibleQuestionIndices(test) {
+  if (!test || !test.questions) return [];
+  return test.questions
+    .map((q, idx) => ({ q, idx }))
+    .filter(({ q }) => {
+      if (state.partFilter === "part1") return q.number >= 1 && q.number <= 13;
+      if (state.partFilter === "part2") return q.number === 14;
+      if (state.partFilter === "part3") return q.number === 15;
+      if (state.partFilter === "part4") return q.number >= 16;
+      return true;
+    })
+    .map(({ idx }) => idx);
+}
 
 function loadState() {
   try {
@@ -44,6 +60,7 @@ function loadState() {
     if (typeof saved.currentQuestionIdx === "number") state.currentQuestionIdx = saved.currentQuestionIdx;
     if (saved.mode === "practice" || saved.mode === "exam") state.mode = saved.mode;
     if (typeof saved.limitPlays === "boolean") state.limitPlays = saved.limitPlays;
+    if (["all", "part1", "part2", "part3", "part4"].includes(saved.partFilter)) state.partFilter = saved.partFilter;
   } catch (e) {
     console.warn("Could not load saved state:", e);
   }
@@ -58,6 +75,7 @@ function saveState() {
         submitted: state.submitted,
         currentTestIdx: state.currentTestIdx,
         currentQuestionIdx: state.currentQuestionIdx,
+        partFilter: state.partFilter,
         mode: state.mode,
         limitPlays: state.limitPlays,
       })
@@ -90,6 +108,7 @@ function getTestAnswers(testId) {
 function isQuestionAnswered(testId, q) {
   const ans = getTestAnswers(testId)[q.number];
   if (q.type === "mcq") return ans === 0 || ans === 1 || ans === 2;
+  if (q.type === "double_mcq") return Array.isArray(ans) && ans.some((v) => v === 0 || v === 1 || v === 2);
   if (q.type === "matching") return Array.isArray(ans) && ans.some((v) => v && v.length > 0);
   if (q.type === "opinions") return Array.isArray(ans) && ans.some((v) => v && v.length > 0);
   return false;
@@ -100,6 +119,12 @@ function evaluateQuestion(testId, q) {
   if (!isQuestionAnswered(testId, q)) return null;
   if (q.type === "mcq") {
     return ans === q.answer;
+  }
+  if (q.type === "double_mcq") {
+    const arr = Array.isArray(ans) ? ans : [];
+    const allFilled = q.subquestions.every((_, idx) => arr[idx] === 0 || arr[idx] === 1 || arr[idx] === 2);
+    if (!allFilled) return null;
+    return q.subquestions.every((sq, idx) => arr[idx] === sq.answer);
   }
   if (q.type === "matching") {
     const arr = Array.isArray(ans) ? ans : [];
@@ -249,10 +274,11 @@ function buildAudioPlayer(audioSrc, compact = false) {
 function renderTestSelect() {
   els.testSelect.innerHTML = "";
   state.tests.forEach((t, idx) => {
+    const total = t.questions.length;
     const done = t.questions.filter((q) => isQuestionAnswered(t.id, q)).length;
     const opt = document.createElement("option");
     opt.value = String(idx);
-    opt.textContent = `${t.name} (${done}/15)`;
+    opt.textContent = `${t.name} (${done}/${total})`;
     if (idx === state.currentTestIdx) opt.selected = true;
     els.testSelect.appendChild(opt);
   });
@@ -261,12 +287,21 @@ function renderTestSelect() {
 function renderQuestionNav() {
   const test = state.tests[state.currentTestIdx];
   const showFb = showFeedbackForCurrentTest(test.id);
+  const visibleIndices = getVisibleQuestionIndices(test);
   els.questionNav.innerHTML = "";
 
-  let answeredCount = 0;
-  test.questions.forEach((q, idx) => {
+  if (els.partFilter) {
+    els.partFilter.querySelectorAll(".part-btn").forEach((b) => {
+      b.classList.toggle("active", b.dataset.part === state.partFilter);
+    });
+  }
+
+  const totalCount = test.questions.length;
+  const answeredCount = test.questions.filter((q) => isQuestionAnswered(test.id, q)).length;
+
+  visibleIndices.forEach((idx) => {
+    const q = test.questions[idx];
     const answered = isQuestionAnswered(test.id, q);
-    if (answered) answeredCount++;
 
     const btn = document.createElement("button");
     btn.type = "button";
@@ -293,7 +328,7 @@ function renderQuestionNav() {
   });
 
   els.testTitle.textContent = test.name;
-  els.testProgressText.textContent = `${answeredCount} / 15 câu đã trả lời`;
+  els.testProgressText.textContent = `${answeredCount} / ${totalCount} câu đã trả lời`;
 }
 
 function renderExamSummary() {
@@ -312,6 +347,12 @@ function renderExamSummary() {
     if (q.type === "mcq") {
       subTotal += 1;
       if (ansMap[q.number] === q.answer) subCorrect += 1;
+    } else if (q.type === "double_mcq") {
+      subTotal += q.subquestions.length;
+      const arr = Array.isArray(ansMap[q.number]) ? ansMap[q.number] : [];
+      q.subquestions.forEach((sq, i) => {
+        if (arr[i] === sq.answer) subCorrect += 1;
+      });
     } else if (q.type === "matching") {
       subTotal += q.items.length;
       const arr = Array.isArray(ansMap[q.number]) ? ansMap[q.number] : [];
@@ -331,8 +372,8 @@ function renderExamSummary() {
   els.examSummary.innerHTML = `
     <h3>Kết quả ${test.name}</h3>
     <p style="margin:0;">
-      Đúng hoàn toàn: <strong>${qCorrect} / 15 câu</strong> &nbsp;|&nbsp;
-      Tổng ý đúng (tính cả ý nhỏ câu 14 &amp; 15): <strong>${subCorrect} / ${subTotal}</strong>
+      Đúng hoàn toàn: <strong>${qCorrect} / ${test.questions.length} câu</strong> &nbsp;|&nbsp;
+      Tổng ý đúng (tính cả ý nhỏ câu 14–17): <strong>${subCorrect} / ${subTotal}</strong>
     </p>
   `;
 }
@@ -446,9 +487,11 @@ function renderCurrentQuestion() {
       ? "Part 1 • Trắc nghiệm (A / B / C)"
       : q.type === "matching"
       ? "Part 2 • Nối 4 người nói"
-      : "Part 3 • Thảo luận (Man / Woman / Both)";
+      : q.type === "opinions"
+      ? "Part 3 • Thảo luận (Man / Woman / Both)"
+      : "Part 4 • Nghe đoạn dài (2 câu hỏi)";
   header.innerHTML = `
-    <span class="q-badge">Question ${q.number} of 15</span>
+    <span class="q-badge">Question ${q.number} of ${test.questions.length}</span>
     <span class="q-part-label">${typeLabel}</span>
   `;
 
@@ -503,6 +546,70 @@ function renderCurrentQuestion() {
     });
 
     els.questionCard.appendChild(optsWrap);
+  } else if (q.type === "double_mcq") {
+    els.questionCard.appendChild(buildAudioPlayer(q.audio));
+
+    const listWrap = document.createElement("div");
+    listWrap.className = "subq-list";
+    const letters = ["A", "B", "C"];
+    const currentArr = Array.isArray(ansMap[q.number]) ? ansMap[q.number] : [null, null];
+
+    q.subquestions.forEach((sq, subIdx) => {
+      const block = document.createElement("div");
+      block.className = "subq-block";
+
+      const sqTitle = document.createElement("p");
+      sqTitle.className = "subq-title";
+      sqTitle.textContent = `Câu ${q.number}.${subIdx + 1}: ${sq.prompt}`;
+      block.appendChild(sqTitle);
+
+      const optsWrap = document.createElement("div");
+      optsWrap.className = "options-list";
+      const selected = currentArr[subIdx];
+      const hasSelected = selected === 0 || selected === 1 || selected === 2;
+
+      sq.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-card";
+
+        let statusTxt = "";
+        if (selected === idx) btn.classList.add("selected");
+        if (showFb && hasSelected) {
+          if (idx === sq.answer) {
+            btn.classList.add("correct");
+            statusTxt = "✓";
+          } else if (selected === idx && idx !== sq.answer) {
+            btn.classList.add("wrong");
+            statusTxt = "✗";
+          }
+        }
+
+        btn.innerHTML = `
+          <span class="option-letter">${letters[idx]}</span>
+          <span class="option-text">${escapeHtml(optText)}</span>
+          <span class="option-status">${statusTxt}</span>
+        `;
+
+        btn.addEventListener("click", () => {
+          if (state.mode === "exam" && state.submitted[test.id]) return;
+          const nextArr = Array.isArray(ansMap[q.number]) ? [...ansMap[q.number]] : [null, null];
+          nextArr[subIdx] = idx;
+          ansMap[q.number] = nextArr;
+          saveState();
+          renderQuestionNav();
+          renderTestSelect();
+          renderCurrentQuestion();
+        });
+
+        optsWrap.appendChild(btn);
+      });
+
+      block.appendChild(optsWrap);
+      listWrap.appendChild(block);
+    });
+
+    els.questionCard.appendChild(listWrap);
   } else if (q.type === "matching") {
     const wrap = document.createElement("div");
     wrap.className = "matching-list";
@@ -621,9 +728,11 @@ function renderCurrentQuestion() {
   const studyBlock = renderTranscriptBlock(q);
   if (studyBlock) els.questionCard.appendChild(studyBlock);
 
-  els.qCounter.textContent = `Câu ${q.number} / 15`;
-  els.btnPrev.disabled = state.currentQuestionIdx === 0;
-  els.btnNext.disabled = state.currentQuestionIdx === test.questions.length - 1;
+  const visibleIndices = getVisibleQuestionIndices(test);
+  const posInVisible = visibleIndices.indexOf(state.currentQuestionIdx);
+  els.qCounter.textContent = `Câu ${q.number} / ${test.questions.length}`;
+  els.btnPrev.disabled = posInVisible <= 0;
+  els.btnNext.disabled = posInVisible === -1 || posInVisible >= visibleIndices.length - 1;
 }
 
 function renderModeControls() {
@@ -652,10 +761,26 @@ function bindEvents() {
   els.testSelect.addEventListener("change", (e) => {
     stopCurrentAudio();
     state.currentTestIdx = Number(e.target.value);
-    state.currentQuestionIdx = 0;
+    const vis = getVisibleQuestionIndices(state.tests[state.currentTestIdx]);
+    state.currentQuestionIdx = vis.length ? vis[0] : 0;
     saveState();
     render();
   });
+
+  if (els.partFilter) {
+    els.partFilter.querySelectorAll(".part-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stopCurrentAudio();
+        state.partFilter = btn.dataset.part || "all";
+        const vis = getVisibleQuestionIndices(state.tests[state.currentTestIdx]);
+        if (vis.length && !vis.includes(state.currentQuestionIdx)) {
+          state.currentQuestionIdx = vis[0];
+        }
+        saveState();
+        render();
+      });
+    });
+  }
 
   els.btnPractice.addEventListener("click", () => {
     state.mode = "practice";
@@ -697,19 +822,22 @@ function bindEvents() {
   });
 
   els.btnPrev.addEventListener("click", () => {
-    if (state.currentQuestionIdx > 0) {
+    const vis = getVisibleQuestionIndices(state.tests[state.currentTestIdx]);
+    const pos = vis.indexOf(state.currentQuestionIdx);
+    if (pos > 0) {
       stopCurrentAudio();
-      state.currentQuestionIdx -= 1;
+      state.currentQuestionIdx = vis[pos - 1];
       saveState();
       render();
     }
   });
 
   els.btnNext.addEventListener("click", () => {
-    const test = state.tests[state.currentTestIdx];
-    if (state.currentQuestionIdx < test.questions.length - 1) {
+    const vis = getVisibleQuestionIndices(state.tests[state.currentTestIdx]);
+    const pos = vis.indexOf(state.currentQuestionIdx);
+    if (pos !== -1 && pos < vis.length - 1) {
       stopCurrentAudio();
-      state.currentQuestionIdx += 1;
+      state.currentQuestionIdx = vis[pos + 1];
       saveState();
       render();
     }
@@ -730,7 +858,10 @@ async function init() {
     const data = await res.json();
     state.tests = data.tests || [];
     if (state.currentTestIdx >= state.tests.length) state.currentTestIdx = 0;
-    if (state.currentQuestionIdx >= 15) state.currentQuestionIdx = 0;
+    const vis = getVisibleQuestionIndices(state.tests[state.currentTestIdx]);
+    if (!vis.includes(state.currentQuestionIdx)) {
+      state.currentQuestionIdx = vis.length ? vis[0] : 0;
+    }
     render();
   } catch (err) {
     els.questionCard.innerHTML = `<div class="loading-state">Không tải được dữ liệu bài thi: ${escapeHtml(err.message)}</div>`;

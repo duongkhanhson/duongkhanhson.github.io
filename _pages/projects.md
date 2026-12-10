@@ -10,7 +10,7 @@ Chào mừng đến với danh mục các dự án nghiên cứu và phát tri�
 ## [1. Aptis Listening Practice - 15 Đề Luyện Nghe Tiếng Anh](https://duongkhanhson.github.io/Aptis-Listening-Practice/)
 **Công nghệ:** HTML5, CSS3, Vanilla JavaScript, Neural TTS (`edge-tts`)
 
-Ứng dụng web luyện nghe tiếng Anh theo cấu trúc đề Aptis gồm **15 đề đầy đủ (225 câu hỏi, 270 đoạn audio MP3 giọng neural tự nhiên)** bao gồm đủ 3 dạng bài: Trắc nghiệm A/B/C (câu 1–13), Nối 4 người nói (câu 14) và Thảo luận Man/Woman/Both (câu 15).
+Ứng dụng web luyện nghe tiếng Anh theo cấu trúc đề Aptis gồm **15 đề đầy đủ 17 câu (255 câu hỏi, 300 đoạn audio MP3 giọng neural tự nhiên)** bao gồm đủ 4 phần: Trắc nghiệm A/B/C (câu 1–13), Nối 4 người nói (câu 14), Thảo luận Man/Woman/Both (câu 15) và Nghe đoạn dài 2 câu hỏi (câu 16–17) với bộ lọc học riêng từng phần.
 
 - **2 chế độ học:** Luyện tập (xem đáp án ngay, bật/tắt Transcript & Dịch tiếng Việt) và Thi thử (nộp bài chấm điểm, lưu tiến độ bằng `localStorage`).
 - **Trình phát audio tùy chỉnh:** Tua thời gian, chỉnh tốc độ (`0.75x`, `1x`, `1.25x`) và tùy chọn giới hạn 2 lần nghe như thi thật.
@@ -141,7 +141,7 @@ Welcome to the Projects section, showcasing my research and software development
 ## [1. Aptis Listening Practice - 15 Full Listening Tests](https://duongkhanhson.github.io/Aptis-Listening-Practice/)
 **Technologies:** HTML5, CSS3, Vanilla JavaScript, Neural TTS (`edge-tts`)
 
-An interactive English listening practice web app featuring **15 complete Aptis-style tests (225 questions, 270 neural MP3 audio tracks)** across all 3 parts: Multiple Choice A/B/C (Q1–Q13), 4-Speaker Matching (Q14), and Discussion Opinions Man/Woman/Both (Q15).
+An interactive English listening practice web app featuring **15 complete Aptis-style tests of 17 questions each (255 questions, 300 neural MP3 audio tracks)** across all 4 parts: Multiple Choice A/B/C (Q1–Q13), 4-Speaker Matching (Q14), Discussion Opinions Man/Woman/Both (Q15), and Long Talks with 2 Sub-Questions (Q16–Q17) with a dedicated per-part study filter.
 
 - **Practice & Exam Modes:** Instant answer checking with toggleable Transcript & Vietnamese translation in Practice mode, plus full scoring and `localStorage` progress tracking in Exam mode.
 - **Custom Audio Player:** Seek bar, playback speed (`0.75x`, `1x`, `1.25x`), and optional 2-listen exam limit.

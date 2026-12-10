@@ -1,5 +1,5 @@
 {
-  "title": "Aptis Listening Practice (15 Tests)",
+  "title": "Aptis Listening Practice (15 Full Tests - Questions 1-17)",
   "tests": [
     {
       "id": 1,
@@ -401,6 +401,72 @@
             }
           ],
           "translation": "Người phụ nữ: Thật lòng mà nói, mỗi lần tìm kiếm bất cứ thứ gì trên mạng, tôi đều thấy choáng ngợp. Ngày nay có quá nhiều thông tin trên Internet, và một nửa trong số đó bị trùng lặp hoặc không đáng tin cậy.\nNgười đàn ông: Tôi thì không nghĩ là quá nhiều đâu. Việc có nguồn tài liệu phong phú thực ra là một lợi thế lớn nếu bạn biết cách sàng lọc thông tin nhiễu.\nNgười phụ nữ: Ừ, điều đó đúng—biết cách tìm kiếm đúng và kiểm tra xem trang web có đáng tin hay không chắc chắn đòi hỏi kỹ năng tra cứu thực sự.\nNgười đàn ông: Chính xác, tôi hoàn toàn đồng ý. Bạn phải học cách đánh giá nguồn tin cẩn thận thay vì bấm ngay vào liên kết đầu tiên mình thấy.\nNgười đàn ông: Điều khiến tôi lo hơn là việc liên tục phụ thuộc vào Internet thực sự làm thay đổi cách chúng ta suy nghĩ. Thay vì ghi nhớ kiến thức hay tư duy sâu, não chúng ta chỉ nhớ chỗ để tra cứu.\nNgười phụ nữ: Ồ, tôi không chắc về điều đó đâu. Con người đã dùng sách vở và ghi chú theo cách tương tự suốt nhiều thế kỷ; bản chất quá trình tư duy của chúng ta thực ra không đổi.\nNgười đàn ông: Có thể vậy, nhưng bạn không thể phủ nhận giới trẻ ngày nay trở nên thiếu kiên nhẫn đến mức nào khi mọi thứ tải chỉ trong vài giây. Họ kỳ vọng câu trả lời tức thì cho mọi việc.\nNgười phụ nữ: Đúng rồi, điểm này bạn nói chuẩn đấy. Thế hệ trẻ chắc chắn dễ mất kiên nhẫn hơn nhiều khi việc gì đó cần thời gian."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to an announcer talking about a newly released novel and answer the questions below.",
+          "audio": "audio/t01/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the announcer say about the new novel?",
+              "options": [
+                "It is different from his earlier works",
+                "It is romantic and soft",
+                "It is less famous than his earlier works"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What does the announcer say the writer should do in the future?",
+              "options": [
+                "The writer should continue to write this genre",
+                "The writer should go back to his original genre",
+                "He should listen to critics before writing his next work"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Good morning, everyone, and welcome to our weekly literature spotlight. Today, we're thrilled to introduce a newly released novel by the well-known author James Parker, whose name many of you will recognize from his previous best-selling works such as Whispers of the Heart and Moments Before Dawn. These earlier novels were beloved for their romantic plots, soft tone, and emotional depth that resonated with readers of all ages.\n\nHowever, Parker's newest release, titled Shadow in the Night, takes a completely different direction. Rather than focusing on love and relationships, this novel explores themes of mystery, betrayal, and inner darkness. It tells the story of a man trapped in a web of lies, where nothing is as it seems, and trust is nearly impossible. The tone is much darker, the pacing is faster, and the language more intense than anything Parker has written before.\n\nSome readers have praised the book for its suspense and originality, calling it a bold move that shows the author's growth. Others, however, were taken by surprise and even felt disappointed, saying it lacked the emotional warmth and comfort they had come to expect from his stories. Many critics have also voiced mixed reactions—while they admire Parker's courage to try something new, they suggest he may benefit from listening to critical feedback before deciding which direction to take in future projects.\n\nSo what's next for James Parker? Should he continue down this darker path, or return to the emotional storytelling that first made him famous? Only time will tell—but one thing's for sure: Shadow in the Night has certainly started conversations and stirred curiosity among both fans and critics alike."
+            }
+          ],
+          "translation": "Chào buổi sáng tất cả quý vị, chào mừng đến với chuyên mục văn học hàng tuần của chúng tôi. Hôm nay, chúng tôi rất háo hức giới thiệu một cuốn tiểu thuyết vừa ra mắt của tác giả nổi tiếng James Parker, người mà nhiều bạn có thể đã biết đến qua những tác phẩm bán chạy trước đây như Whispers of the Heart (Lời thì thầm của con tim) và Moments Before Dawn (Những khoảnh khắc trước bình minh). Những tiểu thuyết trước đây của ông được yêu thích nhờ cốt truyện lãng mạn, giọng văn nhẹ nhàng và chiều sâu cảm xúc, chạm đến trái tim của người đọc ở mọi độ tuổi.\n\nTuy nhiên, tác phẩm mới nhất mang tên \"Shadow in the Night\" (Bóng tối trong đêm) lại đi theo một hướng hoàn toàn khác biệt. Thay vì tập trung vào tình yêu và các mối quan hệ, cuốn sách này khai thác các chủ đề về bí ẩn, phản bội và bóng tối nội tâm. Câu chuyện xoay quanh một người đàn ông bị cuốn vào một mạng lưới dối trá, nơi mà không điều gì là sự thật, và việc tin tưởng người khác gần như là điều không thể. Tác phẩm có nhịp truyện nhanh hơn, giọng văn mạnh mẽ hơn và bầu không khí u ám hơn nhiều so với những gì Parker từng viết trước đây.\n\nMột số độc giả đã khen ngợi cuốn sách vì tính hồi hộp và tính đột phá, cho rằng đây là một bước đi táo bạo thể hiện sự trưởng thành trong phong cách viết của ông. Tuy nhiên, cũng có không ít người cảm thấy bất ngờ hoặc thậm chí thất vọng, vì cho rằng tác phẩm thiếu đi sự ấm áp và cảm xúc quen thuộc vốn có trong những cuốn sách trước của Parker. Nhiều nhà phê bình cũng bày tỏ quan điểm trái chiều — họ đánh giá cao sự dũng cảm của ông khi thử nghiệm điều mới, nhưng cũng đề xuất rằng ông nên lắng nghe ý kiến phản hồi từ giới phê bình trước khi quyết định hướng đi cho những dự án tiếp theo.\n\nVậy điều gì đang chờ đợi James Parker ở phía trước? Liệu ông sẽ tiếp tục khai thác phong cách tối tăm, u ám này, hay quay lại với những câu chuyện cảm động đã làm nên tên tuổi của mình? Chỉ có thời gian mới trả lời được — nhưng một điều chắc chắn là Shadow in the Night đã gây ra nhiều cuộc tranh luận và khơi dậy sự tò mò mạnh mẽ từ cả người hâm mộ lẫn giới chuyên môn."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to an expert talking about professionalism and answer the questions below.",
+          "audio": "audio/t01/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the expert say what being professional is all about?",
+              "options": [
+                "To maintain positive attitude",
+                "To create good working environment",
+                "To make good impressions"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What does the expert say about the definition of professionalism?",
+              "options": [
+                "It is the same of 40 years ago",
+                "Our definition of it is changing",
+                "It will not change anymore"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Additionally, with rapid changes in technology and globalization, our definition of professionalism is no longer the same as it was 40 years ago. In the past, being professional often meant simply dressing well, speaking politely, and following office rules. Nowadays, however, that definition is no longer enough.\n\nToday, being professional involves much more than appearance or rule-following. It includes being adaptable, understanding different cultures, and communicating effectively with people from diverse backgrounds. Most importantly, professionals today are expected to maintain a positive attitude, even in challenging situations. This attitude not only helps build better relationships at work but also promotes personal growth and resilience.\n\nIn short, our definition of professionalism is constantly changing, and to keep up, individuals need to stay open-minded, flexible, and emotionally intelligent in the modern workplace."
+            }
+          ],
+          "translation": "Ngoài ra, với những thay đổi nhanh chóng trong công nghệ và toàn cầu hóa, định nghĩa của chúng ta về tính chuyên nghiệp không còn giống như 40 năm trước nữa. Trước đây, việc chuyên nghiệp thường chỉ đơn giản là ăn mặc gọn gàng, nói chuyện lịch sự và tuân thủ các quy tắc văn phòng. Tuy nhiên, ngày nay định nghĩa đó không còn đủ nữa.\n\nNgày nay, tính chuyên nghiệp bao gồm nhiều yếu tố hơn là ngoại hình hay tuân thủ quy định. Nó bao gồm khả năng thích nghi, hiểu biết các nền văn hóa khác nhau và giao tiếp hiệu quả với những người đến từ nhiều hoàn cảnh đa dạng. Điều quan trọng nhất là người làm việc chuyên nghiệp hiện nay được kỳ vọng phải duy trì thái độ tích cực, ngay cả trong những tình huống khó khăn. Thái độ này không chỉ giúp xây dựng mối quan hệ tốt hơn tại nơi làm việc mà còn thúc đẩy sự phát triển cá nhân và khả năng thích ứng.\n\nTóm lại, định nghĩa về tính chuyên nghiệp đang liên tục thay đổi, và để bắt kịp, mỗi cá nhân cần có tư duy cởi mở, linh hoạt và trí tuệ cảm xúc trong môi trường làm việc hiện đại."
         }
       ]
     },
@@ -776,6 +842,72 @@
             }
           ],
           "translation": "Người đàn ông: Bạn có để ý dạo này sinh viên đại học thường xuyên bàn về bầu cử và chính sách công không? Giới trẻ có vẻ quan tâm đến chính trị nhiều hơn trước rất nhiều.\nNgười phụ nữ: Chắc chắn rồi, tôi hoàn toàn đồng ý. Mấy đứa em họ của tôi theo dõi các cuộc tranh luận chính trị rất sát sao và còn đi làm tình nguyện cho các chiến dịch địa phương nữa.\nNgười phụ nữ: Tôi nghĩ mạng xã hội đã thay đổi hoàn toàn chính trị—nó định hình cách các ứng viên vận động, cách cử tri phản ứng, và thậm chí cả những vấn đề nào trở nên lan truyền.\nNgười đàn ông: À, tôi thì không bị thuyết phục rằng nó làm thay đổi bản chất chính trị nhiều đến thế. Suy cho cùng, các đảng phái truyền thống và vấn đề kinh tế thực tế vẫn quyết định cuộc bầu cử, y như trước đây thôi.\nNgười đàn ông: Tuy nhiên, một điểm tích cực hơn là người dân hiện nay nắm bắt thông tin chính trị tốt hơn nhiều vì họ có thể đọc toàn bộ bài phát biểu và chi tiết chính sách trực tuyến bất cứ lúc nào.\nNgười phụ nữ: Tôi thì không cho là hiểu rõ hơn đâu! Hầu hết mọi người chỉ đọc lướt các tiêu đề ngắn hoặc xem những đoạn clip dễ gây hiểu lầm thay vì đọc phân tích nghiêm túc.\nNgười phụ nữ: Dù vậy, một xu hướng đáng khích lệ mà chúng ta đang thấy là ngày càng có nhiều phụ nữ theo đuổi sự nghiệp chính trị và ứng cử vào các vị trí lãnh đạo.\nNgười đàn ông: Đúng vậy, điều đó không thể phủ nhận. Ngày nay có nhiều nữ đại biểu và nữ bộ trưởng hơn hẳn so với hai mươi năm trước."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a writer talking about her experience in writing and choose the correct answer.",
+          "audio": "audio/t02/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the writer believe helps her the most in her writing process?",
+              "options": [
+                "Writing every day for 15-20 minutes",
+                "Create dedicated periods for writing",
+                "Finding a quiet space to work"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What does the writer regret doing during her experience with writer's block?",
+              "options": [
+                "Refuse to seek advice of others",
+                "Ignoring feedback from editors",
+                "Writing without a plan"
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Hi everyone! I'd like to share my experience with writer's block during the process of writing my new bestseller. Many people think that to write well, you need to sit down every day for 15 to 20 minutes or find a quiet space. While those strategies work for some, I've found that establishing specific time slots to focus on my writing is what really helps me the most.\n\nLooking back, one of my biggest regrets was not seeking advice when I felt stuck. I tried to handle everything on my own, and that only made things worse. If I had spoken to fellow writers earlier, I might have overcome the block much sooner."
+            }
+          ],
+          "translation": "Chào mọi người! Tôi muốn chia sẻ trải nghiệm của mình về tình trạng bế tắc trong viết lách trong quá trình sáng tác cuốn sách bán chạy mới nhất. Nhiều người cho rằng để viết tốt, bạn cần ngồi xuống viết mỗi ngày 15 đến 20 phút hoặc tìm một không gian yên tĩnh. Mặc dù những cách đó hiệu quả với một số người, nhưng tôi nhận ra rằng việc thiết lập những khoảng thời gian cụ thể để tập trung vào việc viết mới thực sự giúp tôi hiệu quả nhất.\n\nKhi nhìn lại, một trong những điều tôi hối tiếc nhất là đã không tìm kiếm lời khuyên khi gặp bế tắc. Tôi đã cố gắng tự giải quyết mọi thứ, và điều đó chỉ khiến tình hình tồi tệ hơn. Nếu tôi nói chuyện với các nhà văn khác sớm hơn, có lẽ tôi đã vượt qua được sự bế tắc đó nhanh hơn nhiều."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "The radio is talking about a musician's career and latest albums. Listen and choose the correct answer.",
+          "audio": "audio/t02/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What has the musician decided regarding his singing career?",
+              "options": [
+                "He will retire from singing professionally.",
+                "He will make a comeback after a long break.",
+                "He will inform fans about new albums."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What could the musician have achieved with his recent albums?",
+              "options": [
+                "He could have been more successful.",
+                "He could have inspired future generations in general.",
+                "He could have gotten a bigger fan base."
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Good afternoon, everyone! Today, we're diving into the life of a beloved musician who has decided to retire from singing professionally. Unlike in the past, where he would inform his fans and then make a comeback after a long break, this time he's serious about stepping away for good.\n\nMany fans have expressed both sadness and admiration. While his recent albums have received critical acclaim, there's a sense that he could have reached even greater heights if he had continued. Some believe he had the potential to become even more successful and to shape the future of music in new ways."
+            }
+          ],
+          "translation": "Chào buổi chiều tất cả mọi người! Hôm nay, chúng ta sẽ cùng tìm hiểu về cuộc đời của một nghệ sĩ được yêu mến, người đã quyết định nghỉ hát chuyên nghiệp. Không giống như trước đây, khi anh ấy chỉ thông báo cho người hâm mộ rồi lại quay trở lại sau một thời gian dài vắng bóng, thì lần này anh thật sự nghiêm túc với quyết định rời xa sân khấu mãi mãi.\n\nNhiều người hâm mộ đã bày tỏ sự tiếc nuối xen lẫn ngưỡng mộ. Mặc dù các album gần đây của anh nhận được nhiều lời khen ngợi từ giới phê bình, nhưng vẫn có cảm giác rằng anh có thể đạt được thành công lớn hơn nữa nếu tiếp tục. Một số người tin rằng anh ấy có tiềm năng trở nên thành công hơn nữa và góp phần định hình tương lai của âm nhạc theo những cách mới mẻ."
         }
       ]
     },
@@ -1219,6 +1351,72 @@
             }
           ],
           "translation": "Người phụ nữ: Trông thú vị đấy. Bạn đang đọc gì thế?\nNgười đàn ông: Ồ, tôi vừa đọc được một báo cáo rất hay về các trường đại học và cách họ thay đổi trong thời đại số. Một điểm rất rõ là internet đã giúp giáo dục đại học trở nên dễ tiếp cận hơn nhiều đối với sinh viên ở khắp mọi nơi.\nNgười phụ nữ: Tôi hoàn toàn đồng ý. Những người ở thị trấn xa xôi hoặc đang đi làm toàn thời gian giờ có thể tham gia bài giảng trực tuyến mà không cần chuyển chỗ ở.\nNgười đàn ông: Đúng thế, dù tôi vẫn tin rằng các tương tác xã hội trực tiếp là yếu tố thiết yếu của đời sống đại học. Việc học cùng bạn bè trong khuôn viên trường rèn luyện kỹ năng làm việc nhóm và giao tiếp mà màn hình không thể thay thế được.\nNgười phụ nữ: Thật ra tôi nghĩ điều đó bị thổi phồng quá. Rất nhiều người học độc lập vẫn tiến bộ tốt trong các chương trình trực tuyến yên tĩnh mà không cần giao lưu liên tục ở trường.\nNgười phụ nữ: Một vấn đề khác tôi nhận thấy là việc cung cấp chương trình học quá đa dạng không phải lúc nào cũng tốt. Khi các trường thêm quá nhiều môn tự chọn theo trào lưu, các môn cốt lõi sẽ mất đi chiều sâu và sinh viên dễ bị mất phương hướng.\nNgười đàn ông: Tôi lại nhìn nhận khác—chương trình học đa dạng và rộng mở giúp sinh viên khám phá nhiều lĩnh vực và phát hiện những thế mạnh bất ngờ. Hơn nữa, tôi nghĩ nên khuyến khích sự cạnh tranh lành mạnh giữa các trường đại học vì nó thúc đẩy mọi cơ sở cải thiện chất lượng giảng dạy và nghiên cứu.\nNgười phụ nữ: Ừm, tôi thì muốn thấy các trường đại học hợp tác và chia sẻ nguồn lực hơn là cạnh tranh nhau vì bảng xếp hạng."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to an office worker talking about working from home and answer the questions below.",
+          "audio": "audio/t03/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does she say about working at home?",
+              "options": [
+                "There are no distractions",
+                "Not good as expected",
+                "Video calls are superior to face-to-face conversation"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "According to the author, working from home:",
+              "options": [
+                "Needs a big home office",
+                "Do not require self-motivation.",
+                "It depends on your situation and personality"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Working from home has its pros and cons, and I have mixed feelings about it. On one hand, I find that I work effectively without the distractions of my colleagues chatting. However, later, I get distracted by other things around the house such as the dirty laundry or the unwashed dishes. I can focus on my tasks and complete them much faster. It's nice to set my own schedule and take breaks when I want.\n\nHowever, working from home is not as good as I expected. I sometimes feel lonely without the social interaction from the office. Video calls are helpful, but they can't replace face-to-face conversations. In my opinion, working from home really depends on your personality and situation. Some people thrive in a quiet environment, while others may struggle without direct contact and structure."
+            }
+          ],
+          "translation": "Làm việc tại nhà có cả mặt tích cực lẫn tiêu cực, và tôi có cảm giác lẫn lộn về điều này. Một mặt, tôi thấy mình làm việc hiệu quả hơn khi không bị làm phiền bởi tiếng nói chuyện của đồng nghiệp. Tuy nhiên, sau đó, tôi lại bị phân tâm bởi những việc vặt trong nhà như quần áo bẩn hoặc bát đĩa chưa rửa. Tôi có thể tập trung vào công việc và hoàn thành chúng nhanh hơn nhiều. Thật tuyệt khi tôi có thể tự sắp xếp thời gian làm việc và nghỉ ngơi khi tôi muốn.\n\nTuy nhiên, làm việc tại nhà không tốt như tôi mong đợi. Đôi khi tôi cảm thấy cô đơn khi thiếu sự tương tác xã hội từ văn phòng. Các cuộc gọi video rất hữu ích, nhưng chúng không thể thay thế các cuộc trò chuyện trực tiếp. Theo tôi, làm việc tại nhà thực sự phụ thuộc vào tính cách và hoàn cảnh của mỗi người. Một số người phát huy tốt trong môi trường yên tĩnh, trong khi những người khác có thể gặp khó khăn nếu thiếu sự tiếp xúc trực tiếp và tính kỷ luật."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to an expert talking about the importance of sleep and answer the questions below.",
+          "audio": "audio/t03/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "The most important things to help sleep well is",
+              "options": [
+                "Blocking noise and light is the key",
+                "Beds are best for sleeping",
+                "Resting sufficiently is necessary"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "According to the expert, what is the public attitude towards sleeping?",
+              "options": [
+                "The media overemphasize the subject",
+                "The young generation tend to have unhealthy sleeping habits.",
+                "Sleeping quality has deteriorated over time."
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Sleep is very important for our health, but there are many ideas about it that are not entirely true. Many people say you should sleep at fixed hours to get enough rest, but that isn't always necessary according to science. Our bodies can adjust to different sleep schedules, so it really depends on the individual. Another common belief is that you should always sleep on a bed instead of a hard floor, but this is questionable. What everyone agrees on and what studies show is that blocking out light and noise is the key to improving sleep quality. It's not just about how long you sleep, but how well you sleep.\n\nAt the same time, when it comes to the public attitude toward sleep, I believe the media tend to overemphasize the subject, turning every minor habit into a major health alarm. While some claim that overall sleep quality has deteriorated over time or blame the younger generation for unhealthy habits, those concerns are often exaggerated. So instead of focusing too much on strict routines, people should simply focus on creating the right conditions for rest."
+            }
+          ],
+          "translation": "Giấc ngủ rất quan trọng đối với sức khỏe của chúng ta, nhưng có nhiều quan niệm không hoàn toàn đúng về giấc ngủ. Nhiều người nói rằng bạn nên ngủ vào những giờ cố định để có đủ thời gian nghỉ ngơi, nhưng theo khoa học thì điều đó không phải lúc nào cũng cần thiết. Cơ thể chúng ta có thể thích nghi với các lịch trình ngủ khác nhau, vì vậy điều này thực sự phụ thuộc vào từng cá nhân. Một niềm tin phổ biến khác là bạn nên luôn ngủ trên giường thay vì sàn cứng, nhưng điều này còn gây tranh cãi. Điều mà mọi người đều đồng ý và các nghiên cứu chỉ ra là việc chặn ánh sáng và tiếng ồn chính là chìa khóa giúp cải thiện chất lượng giấc ngủ. Vấn đề không chỉ là ngủ bao lâu, mà còn là ngủ sâu và ngon như thế nào.\n\nĐồng thời, khi nói đến thái độ của công chúng đối với giấc ngủ, tôi cho rằng truyền thông thường thổi phồng quá mức chủ đề này, biến mọi thói quen nhỏ thành hồi chuông cảnh báo lớn về sức khỏe. Dù có ý kiến cho rằng chất lượng giấc ngủ nói chung đã suy giảm theo thời gian hay đổ lỗi cho thế hệ trẻ có thói quen thiếu lành mạnh, những lo ngại đó thường bị phóng đại. Vì thế, thay vì quá chú trọng vào lịch trình nghiêm ngặt, mọi người chỉ cần tập trung vào việc tạo điều kiện thích hợp cho sự nghỉ ngơi."
         }
       ]
     },
@@ -1634,6 +1832,72 @@
             }
           ],
           "translation": "Người đàn ông: Bạn đã xem đề xuất của hội đồng thành phố về việc biến các sân thượng bỏ trống và khu đất hoang thành trang trại đô thị chưa?\nNgười phụ nữ: Rồi, mình có đọc qua. Nhưng thật lòng mà nói, nhà ở hiện giờ khan hiếm quá nên không gian sinh sống quan trọng hơn không gian trồng trọt nhiều. Chúng ta nên xây căn hộ trước khi làm vườn.\nNgười đàn ông: Mình hiểu tình trạng thiếu nhà ở, nhưng mình vẫn nghĩ không gian nông nghiệp đô thị xứng đáng được ưu tiên ngang bằng với nhà ở. Hơn nữa, bạn không thể phủ nhận những khu trồng trọt xanh mát trông rất thu hút giữa thành phố toàn bê tông.\nNgười phụ nữ: Ồ, điểm đó thì mình hoàn toàn đồng ý với bạn—những khu vườn xanh và trang trại trên mái nhà trông cực kỳ bắt mắt và làm bừng sáng những khu phố buồn tẻ.\nNgười đàn ông: Và hãy nghĩ đến khía cạnh tài chính nữa: tạo ra không gian trồng trọt tại chỗ sẽ thực sự có lợi cho kinh tế đô thị nhờ tạo việc làm và giảm chi phí vận chuyển thực phẩm.\nNgười phụ nữ: Mình thì hoài nghi điều đó. Các trang trại đô thị quá nhỏ và chi phí vận hành cao, nên chúng sẽ chẳng tạo ra khác biệt lớn cho kinh tế thành phố đâu.\nNgười đàn ông: Có thể chưa phải ngay lập tức, nhưng có một điều rõ ràng: các thành phố đang phát triển cần thêm nhiều thực phẩm tươi sống, và không gian trồng trọt đô thị có thể giúp đáp ứng nhu cầu thực phẩm đó.\nNgười phụ nữ: Ừ, điểm đó bạn nói đúng—các thành phố chắc chắn cần thêm nguồn cung thực phẩm tươi đáng tin cậy."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to an advertising expert talking about the advertising industry.",
+          "audio": "audio/t04/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the expert say about the negative side of advertising?",
+              "options": [
+                "Series are damaged by overexposure.",
+                "Advertisements might sometimes be repetitive which is annoying.",
+                "Advertising costs the same amount of money to produce a movie."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "In what way can advertising affect sports?",
+              "options": [
+                "They help to attract more fans.",
+                "They can boost ticket sales and sales of sports related items.",
+                "They can generate negative publicity for the sport"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Advertising in sports has become a double-edged sword. Many fans grow tired of seeing the same commercials repeatedly during games and events. This constant bombardment can lead to frustration, causing viewers to feel disconnected from the sport they love. It's not unusual to hear that the repeated presence of the same brands can reduce enthusiasm and interest, and even make fans less excited about the tournament. In extreme cases, some TV series have even been damaged by overexposure. While advertising is a powerful tool, it must be used carefully to avoid generating negative publicity and associations for the sport, especially in an arena where passion and emotion run deep."
+            }
+          ],
+          "translation": "Quảng cáo trong thể thao đã trở thành một con dao hai lưỡi. Nhiều người hâm mộ cảm thấy mệt mỏi khi phải xem đi xem lại cùng một mẫu quảng cáo trong các trận đấu và sự kiện. Việc lặp đi lặp lại liên tục như vậy có thể gây ra cảm giác khó chịu, khiến khán giả dần mất kết nối với môn thể thao mà họ yêu thích. Không hiếm khi người ta nghe thấy rằng sự xuất hiện lặp đi lặp lại của cùng một thương hiệu khiến người hâm mộ giảm sự hào hứng và quan tâm, thậm chí bớt phấn khích với cả giải đấu. Trong những trường hợp nghiêm trọng, thậm chí có những loạt phim truyền hình đã bị tổn hại vì xuất hiện quá mức trong quảng cáo. Dù quảng cáo là một công cụ mạnh mẽ, nhưng nó cần được sử dụng một cách cẩn thận để tránh tạo ra dư luận tiêu cực và những liên tưởng xấu cho môn thể thao, đặc biệt là trong lĩnh vực mà cảm xúc và sự đam mê luôn rất mãnh liệt."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a critic talking about a newly broadcasted TV series.",
+          "audio": "audio/t04/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What happened to the TV series?",
+              "options": [
+                "It didn't receive enough investment at the early stage.",
+                "It was overlooked by critics.",
+                "It caught the audience's attention from the start."
+              ],
+              "answer": 2
+            },
+            {
+              "prompt": "According to the expert, what is the series' potential?",
+              "options": [
+                "It helps to reach new customers.",
+                "New seasons will be produced due to great demand.",
+                "It inspires young filmmakers to follow a new movie-making style."
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "A famous TV series called Mystery City was recently broadcasted, and it caught the audience's attention from the first episode. The first episode was filled with surprises and suspense that left viewers eager for more. What made the show stand out was its creative plot combined with powerful acting and unexpected twists. Some people even compared it to top-level international productions. According to experts, this series has great marketing potential as it helps reach new customers and attract viewers who may not usually watch this genre. Social media was also flooded with comments and shares, which boosted the show's popularity. Mystery City is becoming more than just a TV series—it's quickly turning into a cultural trend."
+            }
+          ],
+          "translation": "Một bộ phim truyền hình nổi tiếng có tên là Mystery City vừa mới được phát sóng, và nó đã thu hút sự chú ý của khán giả ngay từ tập đầu tiên. Tập đầu tiên tràn ngập những tình tiết bất ngờ và hồi hộp khiến người xem mong đợi những tập tiếp theo. Điều làm cho bộ phim nổi bật là cốt truyện sáng tạo kết hợp với diễn xuất ấn tượng và những bước ngoặt khó đoán. Một số người thậm chí còn so sánh nó với các tác phẩm quốc tế đình đám. Theo các chuyên gia, loạt phim này có tiềm năng tiếp thị rất lớn vì nó giúp tiếp cận những khách hàng mới và thu hút các khán giả thường không xem thể loại này. Mạng xã hội cũng tràn ngập bình luận và lượt chia sẻ, góp phần đẩy mạnh độ phổ biến của bộ phim. Mystery City giờ đây không chỉ là một loạt phim truyền hình — mà đang dần trở thành một xu hướng văn hóa."
         }
       ]
     },
@@ -2033,6 +2297,72 @@
             }
           ],
           "translation": "Người đàn ông: Bạn đã nghe tin về trung tâm địa phương mới sẽ khai trương vào tuần tới chưa? Tôi nghĩ đó sẽ là một nơi tuyệt vời để tổ chức triển lãm. Nhưng bạn biết đấy, tôi tin các buổi triển lãm nên mới mẻ và đa dạng. Chúng cần giới thiệu những ý tưởng mới chứ không chỉ lặp đi lặp lại mấy thứ cũ kỹ.\nNgười phụ nữ: Tôi đồng ý là triển lãm nên thú vị, nhưng tôi không chắc lần nào cũng cần phải khác hoàn toàn. Đôi khi việc tôn vinh truyền thống của chúng ta cũng rất hay, ngay cả khi các phong tục truyền thống đang dần mất đi ý nghĩa.\nNgười đàn ông: Điểm đó cũng có lý—tôi thực sự nhận thấy nhiều phong tục truyền thống ngày nay không còn mang nhiều ý nghĩa với mọi người như trước nữa.\nNgười phụ nữ: Chính xác. Thật ra tôi lo rằng các lễ hội địa phương sẽ sớm biến mất trong tương lai gần vì ngày càng ít người trẻ muốn đứng ra tổ chức.\nNgười đàn ông: Ồ, tôi thì không nghĩ bi quan đến mức đó đâu. Các lễ hội địa phương ở đây vẫn là những sự kiện cộng đồng rất lớn—chúng sẽ thích nghi và còn tồn tại lâu dài.\nNgười phụ nữ: Có lẽ vậy, nếu nhà trường vào cuộc. Tôi tin chắc rằng trường học là nơi quan trọng nhất trong việc định hình các thế hệ tương lai và dạy các em trân trọng di sản của chúng ta.\nNgười đàn ông: Thật lòng mà nói, tôi không chắc trường học đóng vai trò lớn nhất đâu. Gia đình và những không gian cộng đồng như trung tâm địa phương mới này mới tác động đến giới trẻ nhiều hơn lớp học.\nNgười phụ nữ: Ừ, dù thế nào đi nữa thì hãy hy vọng trung tâm sẽ gắn kết cả khu phố khi khai trương."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "An expert is giving comments on a newly released movie.",
+          "audio": "audio/t05/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What part of the movie is disappointing?",
+              "options": [
+                "The dialogues seems unrealistic",
+                "The settings don't make sense",
+                "The original cast was replaced"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What is the expert comment on the movie industry?",
+              "options": [
+                "Technology will soon replace human actors.",
+                "The new industry demand is negatively influencing script production",
+                "New story plots should be invented to capture the audience's interest"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "As a long-time observer of the film industry, I couldn't help but notice that The Silver Horizon, while visually stunning, suffers in certain key areas. The first half of the film, in particular, feels disconnected in terms of character development. Now, while I understand the need for certain creative liberties, I found the dialogue to be far from realistic. It's almost as if the characters are speaking as though they're in a different era or context altogether, and it really pulls the viewer out of the experience. The conversation between the protagonist and his mentor, for example, is meant to be emotionally charged, yet the words used were so stiff that it felt forced, almost like a stage play instead of natural human interaction. This is a sign, I believe, that the new industry demand for rapid content is negatively influencing script production, pushing writers to sacrifice authenticity for speed."
+            }
+          ],
+          "translation": "Là một người quan sát lâu năm trong ngành công nghiệp điện ảnh, tôi không thể không nhận thấy rằng bộ phim The Silver Horizon, mặc dù có hình ảnh tuyệt đẹp, nhưng lại có một số điểm yếu. Cụ thể, nửa đầu của phim dường như thiếu sự gắn kết trong phát triển nhân vật. Dù tôi hiểu rằng đôi khi cần có sự tự do sáng tạo, nhưng tôi thấy lời thoại khá phi thực tế. Gần như thể các nhân vật đang nói những câu thoại dành cho một thời đại hoặc bối cảnh hoàn toàn khác, và điều đó thật sự khiến người xem thoát khỏi trải nghiệm. Ví dụ, cuộc trò chuyện giữa nhân vật chính và người cố vấn của anh ta được cho là có cảm xúc, nhưng lời thoại lại cứng nhắc, giống như một vở kịch sân khấu thay vì tương tác tự nhiên giữa con người. Tôi cho rằng điều này phản ánh thực trạng rằng nhu cầu mới của ngành về việc sản xuất nội dung nhanh đang ảnh hưởng tiêu cực đến khâu viết kịch bản, khiến các biên kịch phải đánh đổi sự chân thực lấy tốc độ."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "A critic is giving opinions about a restaurant",
+          "audio": "audio/t05/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What are the critic's opinions about the restaurant?",
+              "options": [
+                "The food is not fresh",
+                "The service is not good",
+                "The chief lack of experience"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What can compete with online food delivery?",
+              "options": [
+                "Organic ingredients",
+                "Providing ready-made pack for customers",
+                "Customers feel valued and welcome"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "As someone who's reviewed dining experiences for years, I was looking forward to my visit to La Bella Bistro. The location and ambiance are certainly inviting; however, my overall experience left much to be desired. While the food itself was decent, the real issue lies with the service. From the moment I arrived, it was clear that the staff were either overwhelmed or under-trained. I had to wait far too long for basic requests, and when I did finally receive attention, it was rushed and impersonal. This level of service really detracts from what should be a pleasant evening out. In today's competitive food industry, especially with the rise of online delivery options, what truly sets a restaurant apart is making customers feel valued and welcome."
+            }
+          ],
+          "translation": "Là một người đã đánh giá trải nghiệm ăn uống trong nhiều năm, tôi rất mong chờ chuyến thăm La Bella Bistro của mình. Vị trí và không gian chắc chắn rất hấp dẫn; tuy nhiên, trải nghiệm chung của tôi còn nhiều điều đáng thất vọng. Mặc dù đồ ăn khá ổn, nhưng vấn đề thực sự nằm ở dịch vụ. Ngay từ khi đến nơi, tôi đã nhận ra rằng nhân viên dường như quá tải hoặc không được đào tạo bài bản. Tôi đã phải đợi quá lâu để được phục vụ những yêu cầu cơ bản và khi cuối cùng cũng được phục vụ, thì lại vội vã và thiếu sự quan tâm. Mức độ dịch vụ này thực sự làm giảm đi những gì đáng lẽ phải là một buổi tối vui vẻ. Trong ngành ẩm thực cạnh tranh ngày nay, đặc biệt là với sự phát triển của dịch vụ giao đồ ăn trực tuyến, điều làm nên sự khác biệt thực sự của một nhà hàng chính là khiến khách hàng cảm thấy được trân trọng và chào đón."
         }
       ]
     },
@@ -2456,6 +2786,72 @@
             }
           ],
           "translation": "Nam: Tôi vừa đọc được một báo cáo thú vị về cách các trường đại học đang thay đổi trong thời đại số. Một điểm rất rõ ràng là internet đã mở ra cơ hội cho rất nhiều người học.\nNữ: Chắc chắn rồi, cả hai chúng ta đều đồng ý điều đó. Mọi người từ các hoàn cảnh khác nhau giờ có thể tiếp cận giáo dục chất lượng trực tuyến mà không cần đến tận khuôn viên trường.\nNam: Đúng vậy, dù tôi vẫn tin rằng các tương tác xã hội trực tiếp là thiết yếu đối với đời sống đại học. Việc gặp gỡ bạn cùng lớp và tham gia câu lạc bộ dạy những kỹ năng mà màn hình không thể thay thế.\nNữ: Tôi không chắc điều đó thiết yếu với tất cả mọi người. Nhiều sinh viên lớn tuổi hoặc học bán thời gian chỉ tập trung vào bài vở và vẫn học tốt mà không cần đời sống xã hội ở trường.\nNam: Cũng hợp lý. Còn bạn nghĩ sao về việc mở rộng nhiều môn học hơn? Tôi rất thích một chương trình giảng dạy đa dạng.\nNữ: Thật ra, chương trình học đa dạng không phải lúc nào cũng tốt. Quá nhiều môn tự chọn có thể khiến sinh viên xao nhãng khỏi việc nắm vững các kỹ năng cốt lõi.\nNam: Có thể vậy, nhưng tôi cũng nghĩ nên khuyến khích sự cạnh tranh lành mạnh giữa các trường đại học vì điều đó thúc đẩy các trường nâng cao chất lượng giảng dạy.\nNữ: Tôi không đồng ý điểm này—các trường đại học nên hợp tác và chia sẻ nghiên cứu thay vì cạnh tranh lẫn nhau."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a lecturer talking about two big writers of history, which are Shakespares William and Louis Michael.",
+          "audio": "audio/t06/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What was the lecturer's opinion about both authors' past work?",
+              "options": [
+                "They have both been overlooked by ACADEMICS.",
+                "They make reference to each other's work.",
+                "One was less successful than the other."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What did the lecturer say about both authors?",
+              "options": [
+                "Their reputation goes beyond their target audience.",
+                "They should have been more popular.",
+                "It is not always easy for the meanings to be IDENTIFIED."
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Today, I'd like to talk about two of the most influential writers in history: William Shakespeare and Louis Michael. Both of these figures have left a lasting mark on literature, yet interestingly, their contributions have often been overlooked by academics throughout various periods in history. Shakespeare, of course, is a household name, known for his tragic plays and sonnets that explore the depths of human emotion and experience. However, there was a time when scholars dismissed his works as too common, underestimating their complexity. On the other hand, Louis Michael, whose works have reshaped modern storytelling, has yet to receive the recognition he truly deserves. His focus on social issues, mixed with poetic symbolism, is underappreciated in academic circles. In both cases, their works are layered with meanings that are not always easy to identify, which might explain why they are so often misinterpreted or under-analyzed."
+            }
+          ],
+          "translation": "Hôm nay, tôi muốn nói về hai trong số những nhà văn có ảnh hưởng nhất trong lịch sử: William Shakespeare và Louis Michael. Cả hai nhân vật này đều để lại dấu ấn lâu dài trong văn học, nhưng những đóng góp của họ thường bị giới học thuật bỏ qua trong nhiều giai đoạn lịch sử. Shakespeare, ai cũng biết, nổi tiếng với các bi kịch và bài thơ sonnet khai thác chiều sâu cảm xúc của con người và trải nghiệm nhân sinh. Tuy nhiên, đã có thời điểm các học giả coi tác phẩm của ông là quá phổ biến, đánh giá thấp sự phức tạp của chúng. Ngược lại, Louis Michael – người đã định hình lại cách kể chuyện hiện đại – vẫn chưa nhận được sự công nhận mà ông thực sự xứng đáng. Sự tập trung của ông vào các vấn đề xã hội, kết hợp với biểu tượng thi ca, lại bị đánh giá thấp trong giới học thuật. Trong cả hai trường hợp, tác phẩm của họ đều chứa nhiều tầng ý nghĩa mà không dễ nhận ra, điều này có thể giải thích tại sao chúng thường bị hiểu sai hoặc ít được phân tích kỹ lưỡng."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to an educational expert talking about sport competition in school.",
+          "audio": "audio/t06/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What is the expert's opinion about sport competitions?",
+              "options": [
+                "Prepare students for a competitive work environment",
+                "Provide school with external investments",
+                "Nature potential sportsmens for the country."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What is the expert's advice for schools?",
+              "options": [
+                "Should consider sports as a mandatory subject.",
+                "Provides them with a balance in their lives.",
+                "Keep students focus on academic subjects"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "As we consider the role of sports in education, it's essential to recognize the broader impact it has on students' development. Many people view sports as just a physical activity, but its benefits go far beyond that. School sports competitions, in particular, play a crucial role in teaching young people valuable life skills that extend into adulthood. One of the most significant advantages is how these competitions prepare students for a competitive work environment. Through sports, students learn how to handle pressure, face challenges, and develop resilience—qualities that are essential in any career path. Additionally, incorporating sports into school life provides students with a healthy balance between academic focus and physical activity, supporting both mental and emotional well-being."
+            }
+          ],
+          "translation": "Khi chúng ta xem xét vai trò của thể thao trong giáo dục, điều cần thiết là phải nhận ra tác động rộng lớn hơn của nó đối với sự phát triển của học sinh. Nhiều người coi thể thao chỉ là một hoạt động thể chất, nhưng lợi ích của nó còn vượt xa điều đó. Các cuộc thi thể thao ở trường, nói riêng, đóng vai trò quan trọng trong việc dạy cho những người trẻ tuổi các kỹ năng sống có giá trị kéo dài tới tuổi trưởng thành. Một trong những lợi thế quan trọng nhất là các cuộc thi này giúp chuẩn bị cho học sinh bước vào môi trường làm việc cạnh tranh. Thông qua thể thao, học sinh học cách xử lý áp lực, đối mặt với thử thách và phát triển khả năng phục hồi—những phẩm chất rất cần thiết trong bất kỳ con đường nghề nghiệp nào. Ngoài ra, việc đưa thể thao vào cuộc sống học đường giúp học sinh có sự cân bằng lành mạnh giữa học tập và hoạt động thể chất, hỗ trợ cả sức khỏe tinh thần và cảm xúc."
         }
       ]
     },
@@ -2863,6 +3259,72 @@
             }
           ],
           "translation": "Nam: Bạn đã thấy mấy khu vườn rau trên sân thượng ở trung tâm thành phố chưa? Nông nghiệp đô thị đang rất phổ biến, và thật lòng mà nói, những không gian trồng trọt xanh mát đó trông thật thu hút.\nNữ: Tôi đồng ý, chúng chắc chắn trông thu hút hơn hẳn những tòa nhà bê tông xám xịt. Tuy vậy, nhà ở hiện nay quá đắt đỏ nên không gian sống vẫn quan trọng hơn nhiều so với không gian làm nông.\nNam: Tôi không nghĩ nên đặt nhà ở lên trên tất cả. Chúng ta cần sự cân bằng, và nông nghiệp đô thị thực chất còn có lợi cho kinh tế địa phương nhờ tạo việc làm và giảm chi phí vận chuyển thực phẩm.\nNữ: Tôi nghi ngờ việc vài khu vườn nhỏ trong thành phố có thể tạo ra khác biệt thực sự cho nền kinh tế đô thị. Quy mô quá nhỏ để làm được điều đó.\nNam: Dù sao thì khi dân số thành phố tăng nhanh như vậy, ai cũng thấy không gian nông nghiệp của chúng ta cần tạo ra nhiều thực phẩm tươi sạch tại chỗ hơn nữa.\nNữ: Điểm đó thì bạn nói đúng—các thành phố chắc chắn cần thêm nguồn cung thực phẩm từ những không gian này nếu muốn phát huy tác dụng."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a critic talking about a newly broadcasted TV series.",
+          "audio": "audio/t07/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What happened to the TV series?",
+              "options": [
+                "It didn't receive enough investment at the early stage.",
+                "It was overlooked by critics.",
+                "It caught the audience's attention from the start."
+              ],
+              "answer": 2
+            },
+            {
+              "prompt": "According to the expert, what is the series' potential?",
+              "options": [
+                "It helps to reach new customers.",
+                "New seasons will be produced due to great demand.",
+                "It inspires young filmmakers to follow a new movie-making style."
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "A famous TV series called Mystery City was recently broadcasted, and it caught the audience's attention from the start. The first episode was filled with surprises and suspense that left viewers eager for more. What made the show stand out was its creative plot combined with powerful acting and unexpected twists. Some people even compared it to top-level international productions. According to experts, this series has great marketing potential as it helps reach new customers and attract viewers who may not usually watch this genre. Social media was also flooded with comments and shares, which boosted the show's popularity. Mystery City is becoming more than just a TV series—it's quickly turning into a cultural trend."
+            }
+          ],
+          "translation": "Một bộ phim truyền hình nổi tiếng có tên là Mystery City vừa mới được phát sóng, và nó đã thu hút sự chú ý của khán giả ngay từ đầu. Tập đầu tiên tràn ngập những tình tiết bất ngờ và hồi hộp khiến người xem mong đợi những tập tiếp theo. Điều làm cho bộ phim nổi bật là cốt truyện sáng tạo kết hợp với diễn xuất ấn tượng và những bước ngoặt khó đoán. Một số người thậm chí còn so sánh nó với các tác phẩm quốc tế đình đám. Theo các chuyên gia, loạt phim này có tiềm năng tiếp thị rất lớn vì nó giúp tiếp cận những khách hàng mới và thu hút các khán giả thường không xem thể loại này. Mạng xã hội cũng tràn ngập bình luận và lượt chia sẻ, góp phần đẩy mạnh độ phổ biến của bộ phim. Mystery City giờ đây không chỉ là một loạt phim truyền hình — mà đang dần trở thành một xu hướng văn hóa."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to an advertising expert talking about the advertising industry.",
+          "audio": "audio/t07/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the expert say about the negative side of advertising?",
+              "options": [
+                "Series are damaged by overexposure.",
+                "Advertisements might sometimes be repetitive which is annoying.",
+                "Advertising costs the same amount of money to produce a movie."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "In what way can advertising affect sports?",
+              "options": [
+                "They help to attract more fans.",
+                "They can boost ticket sales and sales of sports related items.",
+                "They can generate negative publicity for the sport"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Advertising in sports has become a double-edged sword. Many fans grow tired of seeing the same commercials repeatedly during games and events. This constant bombardment can lead to frustration, causing viewers to feel disconnected from the sport they love. It's not unusual to hear that the repeated presence of the same brands can reduce enthusiasm and interest, and even make fans less excited about the tournament. In extreme cases, some TV series have even been damaged by overexposure. While advertising is a powerful tool, it must be used carefully to avoid generating negative publicity and associations for the sport, especially in an arena where passion and emotion run deep."
+            }
+          ],
+          "translation": "Quảng cáo trong thể thao đã trở thành một con dao hai lưỡi. Nhiều người hâm mộ cảm thấy mệt mỏi khi phải xem đi xem lại cùng một mẫu quảng cáo trong các trận đấu và sự kiện. Việc lặp đi lặp lại liên tục như vậy có thể gây ra cảm giác khó chịu, khiến khán giả dần mất kết nối với môn thể thao mà họ yêu thích. Không hiếm khi người ta nghe thấy rằng sự xuất hiện lặp đi lặp lại của cùng một thương hiệu khiến người hâm mộ giảm sự hào hứng và quan tâm, thậm chí bớt phấn khích với cả giải đấu. Trong những trường hợp nghiêm trọng, thậm chí có những loạt phim truyền hình đã bị tổn hại vì xuất hiện quá mức trong quảng cáo. Dù quảng cáo là một công cụ mạnh mẽ, nhưng nó cần được sử dụng một cách cẩn thận để tránh tạo ra dư luận tiêu cực và những liên tưởng xấu cho môn thể thao, đặc biệt là trong lĩnh vực mà cảm xúc và sự đam mê luôn rất mãnh liệt."
         }
       ]
     },
@@ -3246,6 +3708,72 @@
             }
           ],
           "translation": "Nam: Bạn biết đấy, tôi luôn tin rằng thử vai là phần quan trọng nhất trong sự nghiệp của một diễn viên. Dù bạn tập luyện xuất sắc thế nào đi nữa, nếu không vượt qua buổi thử vai thì bạn chẳng thể tiến xa được.\nNữ: Tôi lại chẳng nghĩ thử vai là phần quan trọng nhất đâu. Quá trình làm việc bền bỉ khi tập dượt và trau dồi kỹ năng thực tế trên phim trường mới quan trọng hơn nhiều về lâu dài.\nNam: Có lẽ vậy, nhưng một diễn viên giỏi vẫn có thể làm những câu thoại yếu trở nên thu hút nhờ năng lượng của mình.\nNữ: Thực ra tôi thấy các diễn viên thường thể hiện tốt nhất khi có kịch bản chặt chẽ và lôi cuốn. Khi câu chữ sắc sảo, diễn xuất của họ tự nhiên sẽ sống động hẳn lên.\nNam: Ý kiến thú vị đấy. Tuy nhiên có một điều rất rõ ràng: diễn xuất sân khấu và diễn xuất điện ảnh khá khác nhau. Nói vang tới hàng ghế cuối chẳng giống chút nào với diễn trước máy quay cận cảnh.\nNữ: Hoàn toàn đồng ý—chúng đòi hỏi những kỹ thuật hoàn toàn khác biệt. Và thành thật mà nói, dù làm việc ở loại hình nào, diễn viên cũng lao động rất vất vả nên cần được khen ngợi và ghi nhận càng nhiều càng tốt.\nNam: Đúng, chắc chắn rồi! Sự công nhận và lời khen của công chúng có ý nghĩa vô cùng lớn trong việc giữ động lực cho diễn viên."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a city planner talk at a press conference about a Regional Development Planning and answer the questions below.",
+          "audio": "audio/t08/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What is one of the main criticisms of the Regional Development Plan?",
+              "options": [
+                "It doesn't provide enough alternatives to driving.",
+                "It places too much emphasis on public transportation.",
+                "It is too expensive to implement the plan."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What challenge is the Regional Development Plan likely to face?",
+              "options": [
+                "It may be delayed due to funding issues.",
+                "It could face difficulties in gaining government approval.",
+                "It is likely to meet resistance from local communities."
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Ladies and gentlemen of the press, thank you for joining us today to discuss our Regional Development Plan. As we move forward with this ambitious project, I'd like to address some of the concerns that have been raised. Now, I've heard whispers about our plan being too expensive or placing excessive emphasis on public transportation. Let me assure you, these are not accurate representations of our vision. Our budget has been carefully calculated, and we believe it strikes the right balance between fiscal responsibility and necessary improvements.\n\nHowever, one fair criticism we have received is that the proposal still doesn't provide enough practical alternatives to driving, such as connected cycling paths or reliable suburban shuttle services. Looking ahead, while our funding is fully secured and government approval is already in place, the main challenge we are likely to face is resistance from local communities concerned about construction disruption and changes to their neighborhoods."
+            }
+          ],
+          "translation": "Thưa quý vị đại diện báo chí, cảm ơn quý vị đã có mặt hôm nay để thảo luận về Kế hoạch Phát triển Khu vực của chúng tôi. Khi triển khai dự án đầy tham vọng này, tôi muốn giải đáp một số lo ngại đã được nêu ra. Tôi có nghe đồn rằng kế hoạch của chúng tôi quá tốn kém hoặc quá chú trọng vào giao thông công cộng. Xin khẳng định rằng những nhận định đó không phản ánh đúng tầm nhìn của chúng tôi. Ngân sách đã được tính toán kỹ lưỡng và chúng tôi tin rằng kế hoạch đạt được sự cân bằng hợp lý giữa trách nhiệm tài chính và những cải thiện cần thiết.\n\nTuy nhiên, một lời phê bình xác đáng mà chúng tôi ghi nhận là bản đề xuất hiện vẫn chưa cung cấp đủ các lựa chọn thay thế thiết thực cho việc lái xe cá nhân, chẳng hạn như làn đường xe đạp kết nối hay dịch vụ xe buýt trung chuyển ở ngoại ô. Nhìn về phía trước, dù nguồn vốn đã được bảo đảm đầy đủ và chính quyền cũng đã phê duyệt, thách thức lớn nhất mà chúng tôi nhiều khả năng sẽ phải đối mặt là sự phản đối từ các cộng đồng địa phương do lo ngại về ảnh hưởng thi công và những thay đổi đối với khu dân cư của họ."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a critic talk about a New series and answer the questions below.",
+          "audio": "audio/t08/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What is one criticism mentioned regarding the series' storytelling?",
+              "options": [
+                "The dialogue is difficult to follow.",
+                "The characters' backgrounds are not explored.",
+                "The plot is overly complicated."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What issue is highlighted about the series' writing?",
+              "options": [
+                "The overall pacing is a bit too slow.",
+                "The humor is poorly executed.",
+                "Many scripts are lacking original ideas."
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Hey everyone, let's talk about this new TV series that's getting a lot of attention. While it's popular, it's got some issues we need to discuss. On the surface, the show is very easy to follow—the dialogue is clear and natural, and the main storyline is quite straightforward rather than overly complicated. However, in terms of storytelling, my biggest criticism is that the characters' backgrounds are barely explored at all. We watch them react to dramatic events, yet we learn almost nothing about their pasts or what drives their choices.\n\nThere is also a noticeable problem with the series' writing. Although the pacing moves briskly and the occasional humor actually lands quite well, many of the scripts feel predictable and lack original ideas. Instead of taking creative risks, the writers rely too heavily on recycled formulas we've already seen in countless other dramas."
+            }
+          ],
+          "translation": "Xin chào mọi người, hãy cùng nói về loạt phim truyền hình mới đang thu hút nhiều sự chú ý này. Mặc dù rất được yêu thích, nhưng bộ phim vẫn có một số vấn đề mà chúng ta cần thảo luận. Thoạt nhìn, bộ phim rất dễ theo dõi—lời thoại rõ ràng, tự nhiên và mạch truyện chính khá đơn giản chứ không hề quá phức tạp. Tuy nhiên, xét về cách kể chuyện, điểm chê lớn nhất của tôi là bối cảnh và quá khứ của các nhân vật hầu như không được khai thác. Chúng ta thấy họ phản ứng trước các tình huống kịch tính, nhưng lại chẳng biết gì về xuất thân hay động cơ đằng sau lựa chọn của họ.\n\nNgoài ra, phần biên kịch của loạt phim cũng có một vấn đề đáng chú ý. Dù nhịp phim diễn ra nhanh gọn và vài tình huống hài hước thi thoảng được thể hiện khá duyên, nhiều kịch bản vẫn tạo cảm giác dễ đoán và thiếu ý tưởng mới mẻ. Thay vì mạo hiểm sáng tạo, các biên kịch lại quá phụ thuộc vào những mô-típ cũ kỹ mà chúng ta đã thấy trong vô số bộ phim chính kịch khác."
         }
       ]
     },
@@ -3629,6 +4157,72 @@
             }
           ],
           "translation": "Nam: Bạn biết đấy, tôi tin rằng thiết kế tòa nhà có thể định hình hành vi và sự tương tác của mọi người. Khi không gian được thiết kế tốt, mọi người thấy thoải mái và tự nhiên bắt đầu kết nối ngay lập tức.\nNữ: Tất nhiên rồi, thiết kế tòa nhà chắc chắn ảnh hưởng đến cách mọi người cư xử. Dù vậy, không có đường tắt tức thì nào cả—việc tạo dựng kết nối cộng đồng thực sự cần thời gian và sự bền bỉ, ngay cả ở những không gian tuyệt vời.\nNam: Ồ, tôi nghĩ kiến trúc tốt đẩy nhanh quá trình đó rất nhiều! Tôi cũng cảm thấy cộng đồng công việc và cộng đồng xã hội về cơ bản giống nhau—cả hai đều cần những không gian thân thiện nơi mọi người cảm thấy được trân trọng.\nNữ: Tôi không nghĩ chúng giống nhau chút nào. Ở nơi làm việc, các mối quan hệ bị chi phối bởi hạn chót và vai trò, còn cộng đồng xã hội hoàn toàn mang tính tự nguyện.\nNam: Có thể vậy, nhưng bạn phải thừa nhận công nghệ đã thay đổi hoàn toàn cách cộng đồng hình thành ngày nay, đặc biệt là với các nhóm khu dân cư trực tuyến.\nNữ: Tôi chưa bị thuyết phục rằng công nghệ làm thay đổi cách cộng đồng thực sự hình thành—mọi người vẫn gắn kết trực tiếp theo cách từ xưa đến nay thôi."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a man talk about life after university and answer the questions below.",
+          "audio": "audio/t09/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "How does life change for graduates after university?",
+              "options": [
+                "They feel more stressed about job seeking",
+                "They are likely to stick to their academic routines",
+                "They are likely to be more flexible and open-minded"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt": "What is a common characteristic of the job market after university?",
+              "options": [
+                "More opportunities for networking",
+                "More competitive",
+                "Many jobs offer great benefits"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Life after university is quite an adventure, and I've learned a lot since graduating last year. The biggest change I've noticed is how different my daily routine is now. Unlike during my university days, I don't have a fixed schedule of classes and study sessions anymore. This has actually made me more adaptable and willing to try new things. I've found myself saying 'yes' to opportunities I might have passed up before, whether it's joining a new club or learning a new skill for work. Speaking of work, the job market is quite an eye-opener. Many graduates expect plenty of networking opportunities or generous benefits right from the start, and some even worry they'll feel constantly stressed about finding a role. In reality, what defines the job market today is how much more competitive it has become, with dozens of qualified applicants applying for every single opening."
+            }
+          ],
+          "translation": "Cuộc sống sau khi tốt nghiệp đại học thật sự là một hành trình đầy trải nghiệm, và tôi đã học hỏi được rất nhiều kể từ khi ra trường vào năm ngoái. Thay đổi lớn nhất mà tôi nhận thấy là nhịp sinh hoạt hằng ngày của mình giờ đây khác biệt ra sao. Không giống như thời còn học đại học, tôi không còn lịch trình cố định với các buổi học và giờ tự học nữa. Điều này thực ra lại giúp tôi trở nên linh hoạt hơn và sẵn sàng thử những điều mới mẻ. Tôi thấy mình nói 'có' với những cơ hội mà trước đây có lẽ tôi đã bỏ qua, dù là tham gia một câu lạc bộ mới hay học thêm một kỹ năng phục vụ công việc. Nói về công việc, thị trường lao động thực sự là một trải nghiệm mở mang tầm mắt. Nhiều sinh viên mới ra trường kỳ vọng sẽ có nhiều cơ hội mở rộng mối quan hệ hoặc các chế độ đãi ngộ hấp dẫn ngay từ đầu, và một số người thậm chí lo lắng mình sẽ luôn căng thẳng khi tìm việc. Trên thực tế, điều đặc trưng nhất của thị trường việc làm ngày nay là mức độ cạnh tranh ngày càng gay gắt, với hàng chục ứng viên đủ năng lực cùng nộp đơn cho mỗi vị trí tuyển dụng."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a man talk about a promotion campaign for a product and answer the questions below.",
+          "audio": "audio/t09/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What is the main issue with the product's promotion campaign?",
+              "options": [
+                "They use exaggerated claims",
+                "It is not targeting the correct market",
+                "It is using outdated advertising methods"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Why is the product struggling to stand out in the market?",
+              "options": [
+                "It is priced too high compared to its competitors",
+                "It is too similar to many existing products",
+                "It is not available in enough stores"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Alright, team, let's talk about the promotion campaign for our new product. Now, we've put in a lot of effort, but we need to face the facts: it's just not hitting the right audience. Our campaign isn't reaching the market we intended. We're getting responses, but from people who aren't really interested in what we're offering. We need to focus on the customers who actually want or need this product, not the ones who are lukewarm about it. Some people suggested our ads look outdated or make exaggerated claims, yet our modern digital strategy is actually quite solid. Another major hurdle is why the product itself struggles to stand out. It's stocked in plenty of stores and priced fairly against competitors, so cost and availability aren't the problem. Simply put, its features are just too similar to dozens of items already on the shelves."
+            }
+          ],
+          "translation": "Được rồi cả nhóm, hãy cùng nói về chiến dịch quảng bá cho sản phẩm mới của chúng ta. Hiện tại, chúng ta đã bỏ ra rất nhiều công sức, nhưng chúng ta cần nhìn thẳng vào sự thật: chiến dịch đang không tiếp cận đúng đối tượng. Chiến dịch của chúng ta không chạm tới được thị trường mục tiêu mà chúng ta hướng đến. Chúng ta có nhận được phản hồi, nhưng lại từ những người không thực sự quan tâm đến sản phẩm mà chúng ta cung cấp. Chúng ta cần tập trung vào những khách hàng thực sự muốn hoặc cần sản phẩm này, chứ không phải những người chỉ hờ hững với nó. Một số người cho rằng quảng cáo của chúng ta trông lỗi thời hoặc đưa ra những tuyên bố phóng đại, nhưng thực ra chiến lược kỹ thuật số hiện đại của chúng ta khá vững vàng. Một trở ngại lớn khác là lý do khiến bản thân sản phẩm khó tạo được dấu ấn. Sản phẩm đã có mặt ở rất nhiều cửa hàng và được định giá hợp lý so với đối thủ, nên giá cả và độ phủ sóng không phải vấn đề. Nói một cách đơn giản, các tính năng của nó quá giống với hàng chục sản phẩm đã có sẵn trên kệ."
         }
       ]
     },
@@ -3996,6 +4590,72 @@
             }
           ],
           "translation": "Nam: Có vẻ như dạo này nơi làm việc nào cũng trải qua những thay đổi liên tục. Thành thật mà nói, tôi nghĩ tính ổn định liên tục rất quan trọng ở nơi làm việc—giữ mọi thứ ổn định giúp nhân viên tập trung và bình tâm.\nNữ: Tôi không đồng ý. Doanh nghiệp ngày nay phải thích nghi nhanh chóng, cứ bám víu vào sự ổn định cũ chỉ kìm hãm đội ngũ thôi. Hơn nữa, dù mọi thứ có ổn định hay không, sự đảm bảo công việc giờ không phải lúc nào cũng được cam kết nữa.\nNam: Tôi nghĩ các công ty coi trọng nhân sự vẫn đảm bảo công việc vững chắc nếu nhân viên làm tốt. Dù sao thì có lẽ cả hai chúng ta đều đồng ý rằng sự hài lòng trong công việc là động lực rất lớn—chẳng ai làm hết sức nếu họ ghét công việc của mình.\nNữ: Ồ, chắc chắn rồi! Cảm thấy hài lòng với công việc hằng ngày là một trong những động lực mạnh mẽ nhất.\nNam: Và một yếu tố lớn khác là công nghệ mới. Nhìn chung, công nghệ rất tốt cho toàn bộ nền kinh tế vì nó nâng cao năng suất và tạo ra các ngành nghề hiện đại.\nNữ: Tôi không chắc nó giúp ích cho toàn bộ nền kinh tế đâu. Tự động hóa thường thay thế các công việc truyền thống và khiến cả nhiều lĩnh vực chật vật đuổi theo."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to an expert talk about how to manage personal finances and answer the questions below.",
+          "audio": "audio/t10/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "How does the speaker recommend saving money effectively?",
+              "options": [
+                "Saving a large amount only on a daily basis.",
+                "Organizing their resources more effectively",
+                "Use credit cards to manage expenses"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "Who does the speaker believe can save money most successfully?",
+              "options": [
+                "Get advice from people that have experience",
+                "Keep all your savings in a single account",
+                "Avoid making any long-term financial plans"
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Good afternoon, everyone! Today, I want to share a few simple tips on how you can manage your personal finances better. Now, I know that saving money can sometimes feel challenging, but there are a few habits that can make it easier. One of the best ways to save effectively is to set aside a fixed amount every month. I recommend you make this a habit. You can even automate it by setting up a transfer from your checking account to your savings account. Rather than trying to put away a huge sum every day or relying on credit cards to cover expenses, the key is organizing your resources more effectively so every dollar has a purpose. Finally, those who save most successfully don't just keep everything in one account or avoid long-term planning—they actively seek advice from people who already have financial experience and learn from their proven strategies."
+            }
+          ],
+          "translation": "Chào buổi chiều mọi người! Hôm nay, tôi muốn chia sẻ một vài mẹo đơn giản về cách bạn có thể quản lý tài chính cá nhân tốt hơn. Tôi biết rằng việc tiết kiệm tiền đôi khi có thể khá khó khăn, nhưng có một số thói quen sẽ giúp việc này trở nên dễ dàng hơn. Một trong những cách tốt nhất để tiết kiệm hiệu quả là trích ra một khoản cố định hằng tháng. Tôi khuyên bạn nên biến việc này thành thói quen. Bạn thậm chí có thể tự động hóa bằng cách thiết lập lệnh chuyển tiền từ tài khoản thanh toán sang tài khoản tiết kiệm. Thay vì cố gắng để dành một số tiền lớn mỗi ngày hay dựa vào thẻ tín dụng để chi trả các khoản phí, chìa khóa nằm ở việc sắp xếp nguồn lực của bạn hiệu quả hơn để mỗi đồng tiền đều có mục đích rõ ràng. Cuối cùng, những người tiết kiệm thành công nhất không chỉ giữ toàn bộ tiền trong một tài khoản duy nhất hay né tránh lập kế hoạch dài hạn—họ chủ động tìm kiếm lời khuyên từ những người đã có kinh nghiệm tài chính và học hỏi từ các chiến lược đã được kiểm chứng của họ."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a woman talk about security cameras and answer the questions below.",
+          "audio": "audio/t10/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What is the speaker's opinion about security cameras at work?",
+              "options": [
+                "People are unnecessarily worried about them",
+                "Most people don't even realize cameras are present",
+                "Cameras should be placed to ensure complete coverage."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "How does the speaker suggest people should feel about security cameras at work?",
+              "options": [
+                "People often find them intimidating and invasive.",
+                "Many believe they are only useful after incidents have occurred.",
+                "People should feel reassured about their presence"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "I've noticed that some of my coworkers get a bit nervous about the security cameras in our office. They often say things like, 'It feels like we're being watched all the time,' or 'I don't like feeling like I'm not trusted.' But honestly, I think people worry too much about it. These cameras aren't there to spy on us or catch us doing something wrong. They're actually there to keep us safe. I mean, think about it—if something were to happen, like a theft or an accident, wouldn't you want there to be a record? Everyone clearly notices they're there, and we certainly don't need cameras covering every single corner of the building. Instead of viewing them as intimidating, invasive, or only useful after an incident happens, I really believe people should feel reassured by their presence, knowing our workplace is protected."
+            }
+          ],
+          "translation": "Tôi nhận thấy một số đồng nghiệp của mình hơi lo lắng về các camera an ninh trong văn phòng. Họ thường nói những câu như 'Cảm giác như lúc nào chúng ta cũng bị theo dõi vậy' hoặc 'Tôi không thích cảm giác mình không được tin tưởng.' Nhưng thật lòng mà nói, tôi nghĩ mọi người đang lo lắng quá mức cần thiết về chuyện đó. Những chiếc camera này không phải được lắp để theo dõi chúng ta hay bắt lỗi ai cả. Thực chất chúng ở đó là để giữ an toàn cho chúng ta. Hãy thử nghĩ xem—nếu có chuyện gì xảy ra, chẳng hạn như trộm cắp hay tai nạn, chẳng phải bạn cũng muốn có dữ liệu ghi lại sao? Ai cũng thấy rõ sự hiện diện của chúng, và chúng ta chắc chắn không cần lắp camera phủ kín mọi ngóc ngách trong tòa nhà. Thay vì coi chúng là thứ gây áp lực, xâm phạm riêng tư hay chỉ có ích sau khi sự cố đã xảy ra, tôi thực sự tin rằng mọi người nên cảm thấy yên tâm trước sự hiện diện của chúng, khi biết rằng nơi làm việc của mình đang được bảo vệ."
         }
       ]
     },
@@ -4383,6 +5043,72 @@
             }
           ],
           "translation": "Người đàn ông: Tôi đang nghĩ đến việc các thế hệ tương lai có thể sẽ thực sự chật vật với tất cả những gì công nghệ thông tin mang lại. Với khối lượng dữ liệu khổng lồ như vậy, rất dễ hiểu tại sao họ có thể cảm thấy choáng ngợp và không biết nên tin vào đâu.\nNgười phụ nữ: Ồ, tôi không quá lo về chuyện đó đâu. Người trẻ lớn lên giữa các công cụ kỹ thuật số nên họ sẽ học được cách chọn lọc thông tin hữu ích. Hơn nữa, hãy nhìn bức tranh tổng thể xem—cuộc cách mạng công nghệ này rất tốt cho nền kinh tế, tạo ra nhiều ngành nghề mới và thúc đẩy năng suất.\nNgười đàn ông: Thúc đẩy năng suất thì đúng rồi, nhưng tôi không chắc lợi ích kinh tế có đến được với tất cả mọi người một cách công bằng hay không. Thêm vào đó, máy móc thông minh đang thay thế lao động con người nhanh hơn bao giờ hết.\nNgười phụ nữ: Dù vậy, tôi thật sự tin rằng không có chiếc máy tính nào vượt trội hơn bộ não con người. Máy móc chỉ làm theo dữ liệu, trong khi con người có sự sáng tạo, đồng cảm và khả năng phán đoán thực thụ.\nNgười đàn ông: Tôi thì không chắc lắm đâu—một số thuật toán đã làm tốt hơn con người trong các tác vụ phức tạp rồi. Tuy nhiên, điều khiến tôi lo lắng là lượng dữ liệu cá nhân mà các công ty thu thập mà không xin phép.\nNgười phụ nữ: Khoản đó thì tôi hoàn toàn đồng ý với anh. Chính phủ và các công ty công nghệ thật sự cần làm nhiều hơn nữa để bảo vệ quyền riêng tư cá nhân trên mạng."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a financial advisor discussing personal finances and answer the questions below.",
+          "audio": "audio/t11/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the speaker say about managing personal finances?",
+              "options": [
+                "Spend less on non-essential items",
+                "Organize their resources more effectively",
+                "Rely on online budgeting tools"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What does the speaker suggest for improving financial management?",
+              "options": [
+                "Invest in more financial apps",
+                "Avoid talking about money with friends",
+                "Seek advice from someone who is experienced"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Managing personal finances is crucial for long-term stability. One of the key strategies is to organize your resources more effectively. This means keeping track of your income, expenses, and savings in a way that makes sense for you. Having a clear overview helps you make informed decisions about where to allocate your money. Many people assume the best approach is simply cutting out every non-essential purchase or relying heavily on online budgeting tools, yet those methods alone rarely solve deeper habits. Similarly, when trying to improve your financial management, investing in more paid apps or avoiding money conversations with friends won't move you forward. Instead, I strongly suggest seeking advice from someone who is experienced, such as a trusted mentor or qualified planner, who can help you avoid common pitfalls and build confidence."
+            }
+          ],
+          "translation": "Quản lý tài chính cá nhân là yếu tố then chốt để đạt được sự ổn định lâu dài. Một trong những chiến lược quan trọng nhất là sắp xếp các nguồn lực của bạn một cách hiệu quả hơn. Điều này có nghĩa là theo dõi thu nhập, chi tiêu và khoản tiết kiệm theo cách phù hợp với bản thân bạn. Có được cái nhìn tổng quan rõ ràng sẽ giúp bạn đưa ra những quyết định sáng suốt về việc phân bổ tiền bạc vào đâu. Nhiều người cho rằng cách tốt nhất chỉ đơn giản là cắt giảm mọi khoản mua sắm không thiết yếu hoặc phụ thuộc quá nhiều vào các công cụ lập ngân sách trực tuyến, nhưng chỉ riêng những phương pháp đó hiếm khi giải quyết được các thói quen sâu xa. Tương tự, khi cố gắng cải thiện việc quản lý tài chính, việc đầu tư thêm vào các ứng dụng trả phí hay né tránh nói chuyện tiền bạc với bạn bè cũng không giúp bạn tiến bộ. Thay vào đó, tôi đặc biệt khuyên bạn nên tìm kiếm lời khuyên từ một người có kinh nghiệm, chẳng hạn như một người cố vấn đáng tin cậy hoặc chuyên gia hoạch định có chuyên môn, người có thể giúp bạn tránh những sai lầm phổ biến và xây dựng sự tự tin."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a reviewer discussing a book about the life of a scientist and answer the questions below.",
+          "audio": "audio/t11/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the speaker say about the way of writing?",
+              "options": [
+                "It is focused on technical details",
+                "It is exciting to read",
+                "It is more of a textbook than a biography"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What does the speaker say about the overall content of the book?",
+              "options": [
+                "It has been written for a general audience",
+                "It is only suitable for experts in the field",
+                "It lacks engaging storytelling"
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Today, I want to share my thoughts on a fascinating book about the life of renowned scientist Dr. Emily Carter. One of the standout features of this book is that the way of writing is exciting for readers. The author has a talent for bringing complex scientific concepts to life, making it an engaging experience. Rather than getting bogged down in dense technical details or reading like a dry textbook, the narrative moves at a lively pace that keeps you turning the pages. As for the overall content, you might expect a biography of a leading researcher to be aimed solely at experts in the field, or to lack compelling storytelling. Fortunately, the opposite is true: it has clearly been written for a general audience, offering warm personal anecdotes alongside accessible explanations that anyone can enjoy."
+            }
+          ],
+          "translation": "Hôm nay, tôi muốn chia sẻ suy nghĩ của mình về một cuốn sách đầy lôi cuốn viết về cuộc đời của nhà khoa học nổi tiếng Tiến sĩ Emily Carter. Một trong những điểm nổi bật nhất của cuốn sách này là lối viết rất cuốn hút đối với người đọc. Tác giả có tài năng đưa những khái niệm khoa học phức tạp trở nên sống động, mang lại một trải nghiệm đọc đầy thú vị. Thay vì sa đà vào các chi tiết kỹ thuật dày đặc hay mang cảm giác như một cuốn sách giáo khoa khô khan, mạch truyện diễn ra với nhịp độ sôi nổi khiến bạn không ngừng lật sang trang tiếp theo. Về tổng thể nội dung, bạn có thể nghĩ rằng tiểu sử của một nhà nghiên cứu hàng đầu sẽ chỉ hướng tới các chuyên gia trong ngành, hoặc thiếu đi cách kể chuyện hấp dẫn. May mắn thay, thực tế hoàn toàn ngược lại: cuốn sách rõ ràng được viết cho đông đảo độc giả phổ thông, kết hợp những câu chuyện đời thường ấm áp cùng các phần giải thích dễ hiểu mà bất kỳ ai cũng có thể thưởng thức."
         }
       ]
     },
@@ -4774,6 +5500,72 @@
             }
           ],
           "translation": "Người phụ nữ: Thật lòng mà nói, tôi cho rằng ca sĩ có thể là những tấm gương tốt cho giới trẻ—nhiều người làm việc chăm chỉ, ủng hộ từ thiện và khích lệ người hâm mộ sống tích cực.\nNgười đàn ông: Tôi không chắc lắm. Rất nhiều ngôi sao nhạc pop cư xử tệ trước truyền thông, nên thanh thiếu niên không nên bắt chước họ. Dù vậy, gu âm nhạc là điều rất mang tính cá nhân—thứ làm tôi rung động có thể chẳng mang lại cảm xúc gì cho bạn.\nNgười phụ nữ: Đúng thế, mỗi người lại đồng cảm với những thể loại hoàn toàn khác nhau tùy vào hoàn cảnh và tính cách của họ.\nNgười đàn ông: Tuy nhiên đồng thời, tôi tin âm nhạc là một ngôn ngữ chung của toàn nhân loại. Bạn có thể nghe một bài hát bằng thứ tiếng mình không biết mà vẫn hiểu được cảm xúc ẩn sau đó.\nNgười phụ nữ: Ừm, bối cảnh văn hóa vẫn rất quan trọng, nên không phải ai cũng cảm nhận một giai điệu giống nhau. Mặt khác, các nhà quảng cáo và nhà làm phim dùng âm nhạc để thao túng cảm xúc của mọi người mà họ không hề hay biết.\nNgười đàn ông: Chắc chắn rồi. Một tiếng đàn vĩ cầm buồn bã trong quảng cáo hay bản nhạc sôi động trong cửa hàng lập tức định hình cảm giác của chúng ta và thậm chí cả cách chúng ta chi tiêu."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a TV announcer talking about a writer's new novel. Choose the correct answers.",
+          "audio": "audio/t12/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the announcer say about the new novel?",
+              "options": [
+                "It is different from his earlier works",
+                "It is romantic and soft",
+                "It is less famous than his earlier works"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What does the announcer say the writer should do in the future?",
+              "options": [
+                "The writer should continue to write this genre",
+                "The writer should go back to his original genre",
+                "He should listen to critics before writing his next work"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Good evening, everyone! Today, we're excited to talk about the latest novel by popular author James Parker. He is known for his softer, romantic stories like Whispers of the Heart, which have touched the hearts of many readers. However, his new novel, Shadow in the Night, is quite different. Rather than focusing on love and relationships, this novel explores themes of mystery, betrayal, and inner darkness. It tells the story of a man trapped in a web of lies, where nothing is as it seems, and trust is nearly impossible. The tone is much darker, the pacing is faster, and the language more intense than anything Parker has written before. Some readers have praised the book for its suspense and originality, calling it a bold move that shows the author's growth. Others, however, were taken by surprise and even felt disappointed, saying it lacked the emotional warmth and comfort they had come to expect from his stories. Many critics have also voiced mixed reactions—while they admire Parker's courage to try something new, they suggest he should listen to critics before deciding which direction to take in his next work. So what's next for James Parker? Should he continue down this darker path, or return to the emotional storytelling that first made him famous? Only time will tell—but one thing's for sure: Shadow in the Night has certainly started conversations and stirred curiosity among both fans and critics alike."
+            }
+          ],
+          "translation": "Chào buổi tối tất cả mọi người! Hôm nay, chúng tôi rất hào hứng giới thiệu cuốn tiểu thuyết mới nhất của tác giả nổi tiếng James Parker. Ông được biết đến với những câu chuyện tình cảm nhẹ nhàng, lãng mạn như Whispers of the Heart (Lời thì thầm của con tim), những tác phẩm đã chạm đến trái tim của rất nhiều độc giả. Tuy nhiên, cuốn tiểu thuyết mới của ông mang tên Shadow in the Night (Bóng tối trong đêm) lại hoàn toàn khác biệt. Thay vì tập trung vào tình yêu và các mối quan hệ, cuốn sách này khai thác các chủ đề về bí ẩn, phản bội và bóng tối nội tâm. Câu chuyện xoay quanh một người đàn ông bị cuốn vào một mạng lưới dối trá, nơi mà không điều gì là sự thật, và việc tin tưởng người khác gần như là điều không thể. Tác phẩm có nhịp truyện nhanh hơn, giọng văn mạnh mẽ hơn và bầu không khí u ám hơn nhiều so với những gì Parker từng viết trước đây. Một số độc giả đã khen ngợi cuốn sách vì tính hồi hộp và sự mới mẻ, cho rằng đây là một bước đi táo bạo thể hiện sự trưởng thành trong phong cách viết của ông. Tuy nhiên, cũng có không ít người cảm thấy bất ngờ hoặc thậm chí thất vọng, vì cho rằng tác phẩm thiếu đi sự ấm áp và cảm xúc quen thuộc vốn có trong những cuốn sách trước của Parker. Nhiều nhà phê bình cũng bày tỏ quan điểm trái chiều—dù đánh giá cao sự dũng cảm của ông khi thử nghiệm điều mới, họ cho rằng ông nên lắng nghe ý kiến từ giới phê bình trước khi quyết định hướng đi cho tác phẩm tiếp theo. Vậy điều gì đang chờ đợi James Parker ở phía trước? Liệu ông sẽ tiếp tục khai thác phong cách u ám này, hay quay lại với lối kể chuyện giàu cảm xúc đã làm nên tên tuổi của mình? Chỉ có thời gian mới trả lời được—nhưng một điều chắc chắn là Shadow in the Night đã gây ra nhiều cuộc tranh luận và khơi dậy sự tò mò mạnh mẽ từ cả người hâm mộ lẫn giới chuyên môn."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "A radio MC talks about a famous musician's life. Choose the correct answers.",
+          "audio": "audio/t12/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What has the musician decided regarding his singing career?",
+              "options": [
+                "He will make a comeback after a long break",
+                "He will retire from singing professionally",
+                "He will inform fans about new albums"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What could the musician have achieved with his recent albums?",
+              "options": [
+                "He could have been more successful",
+                "He could have inspired future generations",
+                "He could have gotten a bigger fan base"
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Good afternoon, everyone! Today, we're diving into the life of a beloved musician who has decided to retire from singing professionally. Unlike in the past, where he would inform his fans and then make a comeback, this time he's serious about stepping away for good. Many fans have expressed both sadness and admiration. While his supporters already form a huge fan base and his classic hits have long inspired younger artists, there's a sense that his recent albums could have been even more successful. Although those latest releases received critical acclaim, some believe he had the potential to reach far greater commercial heights if he had continued promoting them instead of retiring."
+            }
+          ],
+          "translation": "Chào buổi chiều tất cả mọi người! Hôm nay, chúng ta sẽ cùng tìm hiểu về cuộc đời của một nghệ sĩ được yêu mến, người đã quyết định nghỉ hát chuyên nghiệp. Không giống như trước đây, khi anh ấy thường thông báo cho người hâm mộ rồi lại tái xuất, thì lần này anh thật sự nghiêm túc với quyết định rời xa sân khấu mãi mãi. Nhiều người hâm mộ đã bày tỏ sự tiếc nuối xen lẫn ngưỡng mộ. Mặc dù anh vốn đã sở hữu một cộng đồng người hâm mộ đông đảo và các bản hit kinh điển từ lâu đã truyền cảm hứng cho nhiều nghệ sĩ trẻ, vẫn có cảm giác rằng các album gần đây của anh có thể đạt được thành công lớn hơn nữa. Dù những sản phẩm mới nhất đó nhận được nhiều lời khen ngợi từ giới phê bình, một số người tin rằng anh hoàn toàn có tiềm năng vươn tới đỉnh cao thương mại rực rỡ hơn nhiều nếu tiếp tục quảng bá thay vì giải nghệ."
         }
       ]
     },
@@ -5165,6 +5957,72 @@
             }
           ],
           "translation": "Người đàn ông: Dường như dạo gần đây mọi nơi làm việc đều đang trải qua rất nhiều thay đổi. Nhưng thật lòng mà nói, tôi nghĩ tính liên tục và ổn định vẫn rất quan trọng. Khi mọi thứ duy trì đều đặn, nó mang lại cho nhân viên cảm giác an toàn. Nếu mọi thứ thay đổi quá nhanh, nhân viên sẽ khó theo kịp và tổ chức có thể mất phương hướng.\nNgười phụ nữ: Tôi hiểu vì sao mọi người nhớ sự ổn định, nhưng các công ty buộc phải thích nghi nếu không muốn bị đào thải. Trong thị trường ngày nay, sự đảm bảo việc làm đơn giản là không thể chắc chắn được nữa, bất kể bạn đã gắn bó với công ty bao lâu.\nNgười đàn ông: À, tôi nghĩ các công ty trung thực và quản lý tốt vẫn có thể mang lại sự an toàn lâu dài. Dù vậy, cả hai chúng ta đều biết việc gắn bó với công việc không chỉ nằm ở hợp đồng—nếu bạn ghét công việc hằng ngày của mình, bạn sẽ không thể cống hiến hết sức.\nNgười phụ nữ: Hoàn toàn đúng! Sự hài lòng trong công việc chắc chắn là một động lực rất lớn. Khi mọi người thật sự thích công việc và cảm thấy được trân trọng, họ làm việc tốt hơn hẳn so với khi chỉ chạy theo đồng lương.\nNgười đàn ông: Đồng ý. Một thay đổi lớn mà tôi rất hoan nghênh là công nghệ mới tại nơi làm việc—nhìn chung, công nghệ rất tốt cho nền kinh tế vì nó nâng cao hiệu quả và mở ra các thị trường mới.\nNgười phụ nữ: Tôi thì thận trọng hơn về điều đó. Tự động hóa quá nhanh có thể khiến nhiều người lao động mất việc, điều này làm suy giảm chi tiêu trong nước chứ không hẳn giúp ích cho nền kinh tế."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "A Radio MC is talking about research on happiness. Choose the correct answers.",
+          "audio": "audio/t13/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the radio MC say about how the research on happiness has been covered by the media?",
+              "options": [
+                "It has been accurately reported by the media",
+                "It has not been accurately reported by the media",
+                "It has been ignored completely by the media"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "According to the radio MC, what is unlikely regarding the research on happiness?",
+              "options": [
+                "To find personal happiness",
+                "To find a conclusive answer",
+                "To discuss happiness in the media"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Good morning, listeners! Today, we're diving into a recent research study on happiness that has sparked quite a bit of discussion. Unfortunately, it seems that the media has focused more on sensational headlines rather than accurately reporting the core findings of the research. As a result, many people are left with a distorted understanding of what truly contributes to happiness. Clearly, the topic hasn't been ignored—in fact, journalists will likely keep discussing happiness in the media for years to come. And while each of us can still find personal happiness in everyday life, the researchers themselves admit that finding a single, conclusive answer about what makes everyone happy is highly unlikely, simply because human experiences and values vary so widely. Rather than chasing simple formulas from headlines, we should treat these studies as starting points for reflection."
+            }
+          ],
+          "translation": "Chào buổi sáng các thính giả! Hôm nay, chúng ta sẽ cùng tìm hiểu về một nghiên cứu khoa học gần đây về hạnh phúc đã thu hút khá nhiều sự bàn luận. Đáng tiếc là giới truyền thông dường như tập trung nhiều hơn vào những tiêu đề giật gân thay vì đưa tin chính xác các phát hiện cốt lõi của nghiên cứu. Kết quả là nhiều người bị hiểu sai lệch về những yếu tố thực sự tạo nên hạnh phúc. Rõ ràng chủ đề này không hề bị phớt lờ—thực tế, báo chí có lẽ sẽ còn tiếp tục bàn về hạnh phúc trong nhiều năm tới. Và mặc dù mỗi chúng ta vẫn có thể tìm thấy hạnh phúc cá nhân trong cuộc sống hằng ngày, chính các nhà nghiên cứu cũng thừa nhận rằng việc tìm ra một câu trả lời dứt khoát, mang tính kết luận duy nhất về điều gì khiến tất cả mọi người hạnh phúc là rất khó xảy ra, đơn giản vì trải nghiệm và giá trị sống của con người vô cùng đa dạng. Thay vì chạy theo những công thức đơn giản từ các dòng tít, chúng ta nên xem những nghiên cứu này như điểm khởi đầu để tự suy ngẫm."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "An expert is talking about professionalism. Choose the correct answers.",
+          "audio": "audio/t13/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the expert say what being professional is all about?",
+              "options": [
+                "To maintain positive attitude",
+                "To create good working environment",
+                "To make good impressions"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What does the expert say about the definition of professionalism?",
+              "options": [
+                "It is the same of 40 years ago",
+                "Our definition of it is changing",
+                "It will not change anymore"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Woman",
+              "text": "Good morning, everyone! Today, I want to talk about professionalism and how it has changed over the years. To be seen as a professional, it's essential to be friendly, open-minded, and willing to help others. An optimistic attitude not only makes a good impression but also creates a better work environment. In the past—say, 40 years ago—being professional mainly meant dressing neatly, speaking politely, and following a set of rules in the workplace. However, with rapid advancements in technology and the effects of globalization, that definition is no longer enough. Today, being professional involves much more than appearance or rule-following: it includes being adaptable, understanding different cultures, and working well with people from diverse backgrounds. Above all, though, what being professional is really all about is maintaining a positive attitude, even in challenging situations. In short, our definition of professionalism is constantly changing, and it will continue to evolve alongside the modern workplace."
+            }
+          ],
+          "translation": "Chào buổi sáng tất cả mọi người! Hôm nay, tôi muốn nói về tính chuyên nghiệp và cách khái niệm này đã thay đổi qua năm tháng. Để được xem là một người chuyên nghiệp, điều cần thiết là phải thân thiện, cởi mở và sẵn sàng giúp đỡ người khác. Một thái độ lạc quan không chỉ tạo ấn tượng tốt mà còn góp phần xây dựng môi trường làm việc tích cực hơn. Trước đây—chẳng hạn như cách đây 40 năm—việc chuyên nghiệp chủ yếu được hiểu là ăn mặc gọn gàng, nói chuyện lịch sự và tuân thủ các quy tắc tại nơi làm việc. Tuy nhiên, với sự phát triển nhanh chóng của công nghệ và tác động của toàn cầu hóa, định nghĩa đó giờ đây không còn đủ nữa. Ngày nay, tính chuyên nghiệp bao gồm nhiều yếu tố hơn là ngoại hình hay sự tuân thủ quy định: nó đòi hỏi khả năng thích nghi, thấu hiểu các nền văn hóa khác nhau và hợp tác tốt với những người đến từ nhiều hoàn cảnh đa dạng. Nhưng trên hết, điều cốt lõi của sự chuyên nghiệp chính là duy trì một thái độ tích cực, ngay cả trong những tình huống khó khăn. Tóm lại, định nghĩa của chúng ta về tính chuyên nghiệp đang liên tục thay đổi, và nó sẽ còn tiếp tục biến chuyển cùng với môi trường làm việc hiện đại."
         }
       ]
     },
@@ -5548,6 +6406,72 @@
             }
           ],
           "translation": "Người đàn ông: Tối qua tôi có xem một bộ phim tài liệu khá thú vị về nghệ thuật và ngoại hình. Điều khiến tôi ấn tượng là mọi người ở khắp nơi thực ra có những quan niệm rất giống nhau về cái đẹp—sự cân đối, hài hòa và cân bằng tự nhiên dường như thu hút hầu hết tất cả mọi người.\nNgười phụ nữ: Thật sao? Tôi lại nghĩ hoàn toàn ngược lại. Nếu nhìn lại lịch sử, quan niệm về cái đẹp thay đổi rất mạnh theo thời gian. Những gì từng được xem là hợp thời hay thu hút cách đây một trăm năm giờ đây thường trông rất khác.\nNgười đàn ông: Có thể phong cách thời trang thay đổi ở bề ngoài, nhưng những phẩm chất cốt lõi mà con người ngưỡng mộ vẫn gần như giữ nguyên qua các thế hệ. Dù vậy, cái đẹp không chỉ gói gọn trong các bức tranh nổi tiếng hay người mẫu—đôi khi bạn bắt gặp vẻ đẹp đầy cuốn hút ở một bức tường cũ nứt nẻ hay một con phố công nghiệp vắng vẻ.\nNgười phụ nữ: Tôi hoàn toàn đồng ý! Cái đẹp thật sự có thể được tìm thấy ở những nơi không ngờ tới nhất nếu bạn chú ý quan sát, như ngọn cỏ dại mọc xuyên qua vỉa hè sau cơn mưa chẳng hạn.\nNgười đàn ông: Chính xác, tất cả nằm ở việc nhận ra những chi tiết bất ngờ đó.\nNgười phụ nữ: Và trong tương lai, khi truyền thông toàn cầu kết nối nhiều nền văn hóa như vậy, tôi tin chắc những quan niệm truyền thống về cái đẹp sẽ còn thay đổi nhiều hơn nữa trong những thập kỷ tới.\nNgười đàn ông: Có lẽ vậy, nhưng tôi nghi ngờ việc các chuẩn mực cổ điển sẽ biến mất hoàn toàn."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "Listen to a man discussing goal setting. Choose the correct answers.",
+          "audio": "audio/t14/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the speaker say about short-term goals?",
+              "options": [
+                "It allows you to be more flexible",
+                "It creates pressure and limits creativity",
+                "It only applies to specific situations or certain types of people"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt": "What is the speaker's opinion about goal setting?",
+              "options": [
+                "It can lead to confusion and distraction",
+                "It can prevent you from making mistakes",
+                "It can bring about opportunities for individuals"
+              ],
+              "answer": 1
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "When discussing short-term goals, many people mistakenly think they only apply to specific situations or certain types of people. Some believe these goals create pressure and limit creativity, making it seem like they're not worth the effort. However, this view is quite misleading. In reality, short-term goals can actually be very flexible. They allow you to adjust your plans as life changes. For example, if you set a goal to read a few books this month, you might think that's too rigid, but you can easily change that goal if unexpected things come up, like work commitments or social events. Moreover, while some worry that goal setting might cause confusion and distraction, or assume its main purpose is creating new opportunities, I believe its greatest value is that clear goals help prevent you from making costly mistakes along the way."
+            }
+          ],
+          "translation": "Khi bàn về các mục tiêu ngắn hạn, nhiều người lầm tưởng rằng chúng chỉ áp dụng cho những tình huống cụ thể hoặc một số kiểu người nhất định. Một số người lại tin rằng những mục tiêu này tạo ra áp lực và hạn chế sự sáng tạo, khiến chúng có vẻ không đáng để bỏ công sức. Tuy nhiên, quan điểm này khá sai lệch. Trên thực tế, các mục tiêu ngắn hạn thực sự có thể rất linh hoạt. Chúng cho phép bạn điều chỉnh kế hoạch khi cuộc sống thay đổi. Ví dụ, nếu bạn đặt mục tiêu đọc vài cuốn sách trong tháng này, bạn có thể nghĩ điều đó quá cứng nhắc, nhưng bạn hoàn toàn có thể dễ dàng thay đổi mục tiêu đó nếu có những việc bất ngờ phát sinh, như lịch trình công việc hay các sự kiện xã hội. Hơn nữa, trong khi một số người lo ngại việc đặt mục tiêu có thể gây nhầm lẫn và xao nhãng, hoặc cho rằng giá trị chính của nó là mở ra các cơ hội mới, tôi tin rằng lợi ích lớn nhất của việc đặt mục tiêu rõ ràng là giúp bạn tránh mắc phải những sai lầm đáng tiếc trên chặng đường của mình."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "Listen to a TV producer sharing his thoughts on the latest scripts for a new show. Choose the correct answers.",
+          "audio": "audio/t14/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the producer think about the dialogues in the new show?",
+              "options": [
+                "They are perfectly written and engaging.",
+                "They seem unrealistic.",
+                "They reflect real-life conversations well."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "How is the current industry demand affecting the quality of script production?",
+              "options": [
+                "It is allowing for more thorough script development.",
+                "It is leading to more innovative ideas.",
+                "It is negatively influencing script production."
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Recently, I've been reviewing the scripts for our new show, and I can't help but notice that the dialogues feel a bit off. They come across as too polished, almost like the characters are reading from a script rather than having real conversations. I wonder if viewers will notice this lack of authenticity. Some might think it adds a nice touch, or even call the lines perfectly written and engaging, but I believe people connect better with genuine interactions, and right now the dialogue just seems unrealistic. Unfortunately, this reflects a wider problem in television today. Instead of giving writers time for thorough development or encouraging truly innovative ideas, the intense industry demand for fast turnarounds is negatively influencing script production, forcing teams to rush drafts before the characters even sound human."
+            }
+          ],
+          "translation": "Gần đây, tôi đã xem xét lại các kịch bản cho chương trình mới của chúng tôi và không thể không nhận thấy rằng phần lời thoại có cảm giác hơi gượng gạo. Chúng nghe quá trau chuốt, gần như thể các nhân vật đang đọc từ kịch bản thay vì trò chuyện tự nhiên ngoài đời thực. Tôi tự hỏi liệu khán giả có nhận ra sự thiếu chân thực này hay không. Một số người có thể nghĩ điều đó tạo thêm nét thú vị, thậm chí khen những câu thoại ấy được viết hoàn hảo và cuốn hút, nhưng tôi tin rằng người xem kết nối tốt hơn với những tương tác chân thật, và hiện tại phần lời thoại trông khá phi thực tế. Đáng tiếc là điều này phản ánh một vấn đề lớn hơn trong ngành truyền hình ngày nay. Thay vì dành thời gian cho biên kịch phát triển kịch bản kỹ lưỡng hoặc khuyến khích những ý tưởng thực sự sáng tạo, nhu cầu gấp gáp của ngành về tốc độ sản xuất đang ảnh hưởng tiêu cực đến chất lượng viết kịch bản, buộc các đội ngũ phải hoàn thành vội vã các bản thảo trước cả khi nhân vật kịp mang lại cảm giác tự nhiên như con người thật."
         }
       ]
     },
@@ -5915,6 +6839,72 @@
             }
           ],
           "translation": "Người phụ nữ: Anh biết đấy, tôi thật sự tin rằng ca sĩ có thể là những tấm gương tốt cho giới trẻ. Sức ảnh hưởng của họ có thể truyền cảm hứng cho trẻ em theo đuổi ước mơ và thể hiện bản thân. Hãy nghĩ xem có biết bao nghệ sĩ trẻ bắt đầu ca hát vì họ ngưỡng mộ một người nổi tiếng nào đó.\nNgười đàn ông: Tôi hiểu ý bạn, nhưng tôi hơi hoài nghi. Rất nhiều ca sĩ nổi tiếng lại nêu gương xấu qua lối sống của họ, nên trẻ em không nên bắt chước theo. Dù sao thì mọi người cũng thích những nghệ sĩ hoàn toàn khác nhau—gu âm nhạc là một điều mang tính cá nhân cao, phải không?\nNgười phụ nữ: Chắc chắn rồi! Những bài hát yêu thích của tôi hoàn toàn khác với của anh, bởi gu âm nhạc phụ thuộc vào cảm xúc và ký ức riêng của mỗi người.\nNgười đàn ông: Đúng vậy, nhưng tôi vẫn cảm thấy âm nhạc là một ngôn ngữ chung của toàn cầu. Ngay cả khi nghe một bài hát truyền thống từ châu lục khác, bạn cũng lập tức cảm nhận được nó vui tươi hay đau lòng.\nNgười phụ nữ: Tôi chưa hẳn bị thuyết phục—nếu không hiểu văn hóa hay lời bài hát, người nghe thường dễ hiểu nhầm tâm trạng của bản nhạc. Tuy nhiên, điều không thể phủ nhận là âm nhạc có thể được dùng để thao túng cảm xúc con người mạnh mẽ đến mức nào, đặc biệt là trong phim ảnh hoặc các buổi vận động chính trị.\nNgười đàn ông: Ồ, hoàn toàn đồng ý! Chỉ cần lồng nhạc kịch tính vào bất kỳ bài phát biểu hay quảng cáo nào là lập tức mọi người cảm thấy phấn khích hoặc lo sợ đúng theo ý đồ."
+        },
+        {
+          "number": 16,
+          "type": "double_mcq",
+          "prompt": "A man is sharing a new guidebook. Choose the correct answers.",
+          "audio": "audio/t15/q16.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does this guidebook offer to its audience?",
+              "options": [
+                "It focuses solely on historical landmarks.",
+                "It creates an adventure.",
+                "It is difficult to navigate."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What is the speaker's opinion about this guidebook?",
+              "options": [
+                "It caters only to seasoned travelers.",
+                "It is outdated and irrelevant.",
+                "It is suitable for particular generations"
+              ],
+              "answer": 2
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "This guidebook is designed to inspire exploration and curiosity. Instead of simply listing famous landmarks, it encourages readers to step off the beaten path and discover hidden gems. For example, it includes local stories, unique activities, and tips for immersing oneself in the culture of the places they visit. Some might think it is a little bit difficult to navigate, but in reality, it makes each journey feel like an adventure, allowing travelers to create unforgettable memories and experiences that go beyond the typical tourist route. At the same time, it isn't outdated or meant exclusively for seasoned travelers—anyone with curiosity can pick it up. Still, in my opinion, its interactive style and spontaneous recommendations make it particularly suitable for particular generations, especially younger travelers who prefer flexible, experience-driven trips over traditional itineraries."
+            }
+          ],
+          "translation": "Cuốn sách hướng dẫn du lịch này được thiết kế nhằm khơi dậy tinh thần khám phá và sự tò mò. Thay vì chỉ liệt kê các địa danh lịch sử nổi tiếng, cuốn sách khuyến khích độc giả rời khỏi những lối mòn quen thuộc để tự mình tìm kiếm những điểm đến ít người biết. Chẳng hạn, sách có những câu chuyện địa phương, các hoạt động độc đáo và mẹo để hòa mình vào văn hóa của những nơi bạn ghé thăm. Một số người có thể nghĩ rằng cuốn sách hơi khó tra cứu, nhưng thực tế, nó biến mỗi chuyến đi thành một cuộc phiêu lưu đúng nghĩa, giúp du khách tạo nên những kỷ niệm và trải nghiệm khó quên vượt xa lộ trình du lịch thông thường. Đồng thời, cuốn sách không hề lỗi thời hay chỉ dành riêng cho những người đi du lịch dày dạn kinh nghiệm—bất kỳ ai có sự tò mò đều có thể sử dụng. Tuy nhiên, theo ý kiến của tôi, phong cách tương tác cùng những gợi ý ngẫu hứng của nó khiến cuốn sách đặc biệt phù hợp với một số thế hệ nhất định, nhất là những du khách trẻ ưa thích các chuyến đi linh hoạt, thiên về trải nghiệm hơn là lịch trình truyền thống."
+        },
+        {
+          "number": 17,
+          "type": "double_mcq",
+          "prompt": "A reviewer discussing a book about the life of a scientist. Choose the correct answers.",
+          "audio": "audio/t15/q17.mp3",
+          "subquestions": [
+            {
+              "prompt": "What does the speaker say about the way of writing?",
+              "options": [
+                "It is focused on technical details",
+                "It is exciting to read",
+                "It is more of a textbook than a biography"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt": "What does the speaker say about the overall content of the book?",
+              "options": [
+                "It has been written for a general audience",
+                "It is only suitable for experts in the field",
+                "It lacks engaging storytelling"
+              ],
+              "answer": 0
+            }
+          ],
+          "speakers": [
+            {
+              "speaker": "Man",
+              "text": "Today, I want to share my thoughts on a fascinating book about the life of renowned scientist Dr. Emily Carter. One of the standout features of this book is that the way of writing is exciting for readers. The author has a talent for bringing complex scientific concepts to life, making it an engaging experience. You might assume a biography about a physicist would read more like a dry textbook or get lost in heavy technical details, yet the prose remains vivid and accessible from start to finish. As for the overall content, it never feels restricted to experts in the field or short on compelling storytelling. In fact, the book has clearly been written for a general audience, weaving Dr. Carter's personal struggles and major breakthroughs into a story anyone can follow and enjoy."
+            }
+          ],
+          "translation": "Hôm nay, tôi muốn chia sẻ cảm nhận của mình về một cuốn sách đầy hấp dẫn viết về cuộc đời của nhà khoa học danh tiếng Tiến sĩ Emily Carter. Một trong những điểm nổi bật của cuốn sách là lối viết rất lôi cuốn đối với người đọc. Tác giả có khả năng biến những khái niệm khoa học phức tạp trở nên sống động, tạo nên một trải nghiệm đọc đầy thú vị. Bạn có thể cho rằng tiểu sử về một nhà vật lý sẽ giống như một cuốn sách giáo khoa khô khan hoặc sa đà vào các chi tiết kỹ thuật nặng nề, thế nhưng văn phong của tác phẩm luôn giữ được sự sinh động và dễ tiếp cận từ đầu đến cuối. Về nội dung tổng thể, cuốn sách không hề bị giới hạn chỉ dành cho các chuyên gia trong ngành hay thiếu đi lối kể chuyện hấp dẫn. Thực tế là tác phẩm rõ ràng được viết cho đông đảo công chúng, đan xen những trăn trở cá nhân và các bước đột phá lớn của Tiến sĩ Carter thành một câu chuyện mà bất kỳ ai cũng có thể theo dõi và thưởng thức."
         }
       ]
     }
