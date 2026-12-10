@@ -122,6 +122,19 @@ Trong vai một thám tử tài ba, học sinh sẽ tham gia phá giải 15 vụ
 
 ---
 
+## [12. Aptis Listening Practice - 15 Đề Luyện Nghe Tiếng Anh](https://duongkhanhson.github.io/Aptis-Listening-Practice/)
+**Công nghệ:** HTML5, CSS3, Vanilla JavaScript, Neural TTS (`edge-tts`)
+
+Ứng dụng web luyện nghe tiếng Anh theo cấu trúc đề Aptis gồm **15 đề đầy đủ (225 câu hỏi, 270 đoạn audio MP3 giọng neural tự nhiên)** bao gồm đủ 3 dạng bài: Trắc nghiệm A/B/C (câu 1–13), Nối 4 người nói (câu 14) và Thảo luận Man/Woman/Both (câu 15).
+
+- **2 chế độ học:** Luyện tập (xem đáp án ngay, bật/tắt Transcript & Dịch tiếng Việt) và Thi thử (nộp bài chấm điểm, lưu tiến độ bằng `localStorage`).
+- **Trình phát audio tùy chỉnh:** Tua thời gian, chỉnh tốc độ (`0.75x`, `1x`, `1.25x`) và tùy chọn giới hạn 2 lần nghe như thi thật.
+
+🎧 *LUYỆN NGHE TRỰC TIẾP:* **[Mở Web Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**  
+📄 *Chi tiết mã nguồn:* [Thư mục Source Code Aptis-Listening-Practice](https://github.com/duongkhanhson/duongkhanhson.github.io/tree/master/Aptis-Listening-Practice)
+
+---
+
 <hr>
 
 <h2>English</h2>
@@ -233,6 +246,19 @@ Step into the shoes of a brilliant detective to solve 15 major cases across 150 
 
 🎮 *Live Demo:* **[Play Now](https://duongkhanhson.github.io/Sieu-Tham-Tu/)**  
 📄 *Source Code:* [Sieu-Tham-Tu Repo](https://github.com/duongkhanhson/duongkhanhson.github.io/tree/master/Sieu-Tham-Tu)
+
+---
+
+## [12. Aptis Listening Practice - 15 Full Listening Tests](https://duongkhanhson.github.io/Aptis-Listening-Practice/)
+**Technologies:** HTML5, CSS3, Vanilla JavaScript, Neural TTS (`edge-tts`)
+
+An interactive English listening practice web app featuring **15 complete Aptis-style tests (225 questions, 270 neural MP3 audio tracks)** across all 3 parts: Multiple Choice A/B/C (Q1–Q13), 4-Speaker Matching (Q14), and Discussion Opinions Man/Woman/Both (Q15).
+
+- **Practice & Exam Modes:** Instant answer checking with toggleable Transcript & Vietnamese translation in Practice mode, plus full scoring and `localStorage` progress tracking in Exam mode.
+- **Custom Audio Player:** Seek bar, playback speed (`0.75x`, `1x`, `1.25x`), and optional 2-listen exam limit.
+
+🎧 *Live Demo:* **[Open Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**  
+📄 *Source Code:* [Aptis-Listening-Practice Repo](https://github.com/duongkhanhson/duongkhanhson.github.io/tree/master/Aptis-Listening-Practice)
 
 ---
 
