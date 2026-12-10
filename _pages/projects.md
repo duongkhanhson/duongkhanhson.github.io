@@ -15,8 +15,7 @@ Chào mừng đến với danh mục các dự án nghiên cứu và phát tri�
 - **2 chế độ học:** Luyện tập (xem đáp án ngay, bật/tắt Transcript & Dịch tiếng Việt) và Thi thử (nộp bài chấm điểm, lưu tiến độ bằng `localStorage`).
 - **Trình phát audio tùy chỉnh:** Tua thời gian, chỉnh tốc độ (`0.75x`, `1x`, `1.25x`) và tùy chọn giới hạn 2 lần nghe như thi thật.
 
-🎧 *LUYỆN NGHE TRỰC TIẾP:* **[Mở Web Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**  
-📄 *Chi tiết mã nguồn:* [Thư mục Source Code Aptis-Listening-Practice](https://github.com/duongkhanhson/duongkhanhson.github.io/tree/master/Aptis-Listening-Practice)
+🎧 *LUYỆN NGHE TRỰC TIẾP:* **[Mở Web Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**
 
 ---
 
@@ -147,8 +146,7 @@ An interactive English listening practice web app featuring **15 complete Aptis-
 - **Practice & Exam Modes:** Instant answer checking with toggleable Transcript & Vietnamese translation in Practice mode, plus full scoring and `localStorage` progress tracking in Exam mode.
 - **Custom Audio Player:** Seek bar, playback speed (`0.75x`, `1x`, `1.25x`), and optional 2-listen exam limit.
 
-🎧 *Live Demo:* **[Open Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**  
-📄 *Source Code:* [Aptis-Listening-Practice Repo](https://github.com/duongkhanhson/duongkhanhson.github.io/tree/master/Aptis-Listening-Practice)
+🎧 *Live Demo:* **[Open Aptis Listening Practice](https://duongkhanhson.github.io/Aptis-Listening-Practice/)**
 
 ---
 
