@@ -7,6 +7,20 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div id="authGate" class="auth-gate">
+    <div class="auth-card">
+      <div class="brand-badge auth-badge">APTIS</div>
+      <h2>Aptis Listening Practice</h2>
+      <p class="auth-desc">Vui lòng nhập mật khẩu để truy cập 15 đề luyện nghe</p>
+      <form id="authForm" class="auth-form">
+        <input id="authInput" class="auth-input" type="password" inputmode="numeric" placeholder="Nhập mật khẩu..." autocomplete="off" required />
+        <button class="btn btn-primary auth-submit" type="submit">Mở khóa</button>
+      </form>
+      <p id="authError" class="auth-error hidden"></p>
+    </div>
+  </div>
+
+  <div id="appShell" class="app-shell hidden">
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
@@ -70,6 +84,7 @@
       <span>Aptis Listening Practice • Lưu tiến độ tự động trên trình duyệt</span>
     </div>
   </footer>
+  </div>
 
   <script src="app.js"></script>
 </body>

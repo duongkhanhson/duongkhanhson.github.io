@@ -716,7 +716,12 @@ function bindEvents() {
   });
 }
 
+const AUTH_KEY = "aptis_listening_unlocked_v1";
+let appInitialized = false;
+
 async function init() {
+  if (appInitialized) return;
+  appInitialized = true;
   loadState();
   bindEvents();
   try {
@@ -732,4 +737,62 @@ async function init() {
   }
 }
 
-init();
+function setupAuthGate() {
+  const authGate = document.getElementById("authGate");
+  const appShell = document.getElementById("appShell");
+  const authForm = document.getElementById("authForm");
+  const authInput = document.getElementById("authInput");
+  const authError = document.getElementById("authError");
+  const authCard = authGate ? authGate.querySelector(".auth-card") : null;
+
+  const unlock = () => {
+    if (authGate) authGate.classList.add("hidden");
+    if (appShell) appShell.classList.remove("hidden");
+    init();
+  };
+
+  try {
+    if (sessionStorage.getItem(AUTH_KEY) === "1") {
+      unlock();
+      return;
+    }
+  } catch (e) {
+    // Ignore storage restriction
+  }
+
+  if (authInput) authInput.focus();
+  if (!authForm) {
+    unlock();
+    return;
+  }
+
+  authForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const val = (authInput ? authInput.value : "").trim();
+    if (val === atob("MjQxMg==")) {
+      try {
+        sessionStorage.setItem(AUTH_KEY, "1");
+      } catch (err) {
+        // Ignore
+      }
+      if (authError) authError.classList.add("hidden");
+      unlock();
+    } else {
+      if (authError) {
+        authError.textContent = "Mật khẩu không đúng. Vui lòng thử lại!";
+        authError.classList.remove("hidden");
+      }
+      if (authInput) {
+        authInput.value = "";
+        authInput.focus();
+      }
+      if (authCard) {
+        authCard.classList.remove("shake");
+        void authCard.offsetWidth;
+        authCard.classList.add("shake");
+      }
+    }
+  });
+}
+
+setupAuthGate();
